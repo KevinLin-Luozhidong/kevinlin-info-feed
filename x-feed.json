@@ -1,7 +1,967 @@
 {
- "generated_at": "2026-12-12T01:45:57.665Z",
- "count": 909,
+ "generated_at": "2026-12-13T01:48:03.805Z",
+ "count": 1005,
  "posts": [
+  {
+   "text": "Astra 这次解锁的新提示词： 用 C++ 渲染视觉效果 Paul Solt @PaulSolt 10h Astra 6.3 CREATES images with C++. WAY better than image gen or SVG. Just ask: “render visuals in C++. Don’t use SVG or imagegen” It will be tunable and easier to get impossible shots. Quote Peter Gostev @petergostev 12h View media You should design website visuals with C++ instead of image gen or SVG, they are precisely controllable, precise and beautiful. Here's one example, one shot by GPT-6.3-Astra. Take a look here: fruup.petergostev.chatgpt.site Extra explanation from Astra: The C++ renderer uses up to",
+   "url": "https://x.com/oran_ge/status/2131907005694853601",
+   "posted_at": "2026-12-13 00:20:13+00:00",
+   "category": "AI",
+   "blogger": "Orange AI",
+   "handle": "oran_ge",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "GPT 6.3 Astra 的缺点汇总 看完感觉是已经不想为饱和的程序员市场做优化了 3D、视频、游戏是巨大的增量市场 Gegam @Gegam245074 12h GPT-6.3 Astra: first drawbacks and a comparison with Fable 5.2 / Opus 5.5 / Neon 1. Code quality still isn’t ideal Its tendency to cut corners hasn’t gone away. Because of that, it keeps writing obfuscated, hard-to-read constructs. No matter how much you steer it, it will still",
+   "url": "https://x.com/oran_ge/status/2131906171296780498",
+   "posted_at": "2026-12-13 00:16:54+00:00",
+   "category": "AI",
+   "blogger": "Orange AI",
+   "handle": "oran_ge",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "圣诞节年年过，这3道题答对2道就算你赢！🎄 日本人过圣诞节最爱吃什么？风靡全球的圣诞树最早起源于哪里？圣诞节过了这么多年，你真的了解它吗？🎅 三道圣诞冷知识，看看你是不是隐藏的圣诞达人！ 👇 评论区晒出你的成绩！ #圣诞节 #圣诞冷知识 #德国 #趣味问答 00:00",
+   "url": "https://x.com/dw_chinese/status/2131904432681971825",
+   "posted_at": "2026-12-13 00:10:00+00:00",
+   "category": "新闻",
+   "blogger": "dw_chinese",
+   "handle": "dw_chinese",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "电子垃圾回收公司KGS携手新加坡邮政扩大自助回收计划，公众从星期一（12月14日）起可将电子垃圾装入免费小型邮袋“TakeBag Mini”，投放到楼下的新邮政信箱，即可完成回收。 环保更便捷 预订免费邮袋 全国逾2万信箱星期一起可回收电子垃圾",
+   "url": "https://x.com/zaobaosg/status/2131902419214672171",
+   "posted_at": "2026-12-13 00:02:00+00:00",
+   "category": "新闻",
+   "blogger": "联合早报",
+   "handle": "zaobaosg",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "神韵马上要在台湾演出了，赖清德总统会不会像往年一样，继续送花篮，值得观察一下。 我建议还是送，雪中送炭，好过锦上添花。",
+   "url": "https://x.com/wangzhian8848/status/2131902375090958609",
+   "posted_at": "2026-12-13 00:01:49+00:00",
+   "category": "新闻",
+   "blogger": "王局",
+   "handle": "wangzhian8848",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "广电总局落实习近平网络治理要求，红果短剧拦截、下架8.5万部短剧，连“重生”“穿越”的分类入口也被撤下 12月10日，红果短剧发布公告称，自11月以来，平台已累计拦截2.7万部违规短剧，下架5.8万部已上线短剧，另有11534个剧名被认定违规。 Show more View media View media View media View media 李老师不是你老师 @whyyoutouzhele Dec 2 View media +3 中国广电总局加强短剧监管，要求大幅减少“霸总”“重生”等题材 12月1日，中国媒体报道，中国国家广电总局召开微短剧专项治理会议，部署八项治理措施，要求各平台大幅降低“霸总”“重生”“逆袭”“甜宠”“穿越”等同质化内容占比，禁止算法优先推荐此类作品。",
+   "url": "https://x.com/whyyoutouzhele/status/2131901926702993486",
+   "posted_at": "2026-12-13 00:00:02+00:00",
+   "category": "新闻",
+   "blogger": "李老师",
+   "handle": "whyyoutouzhele",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "香港乐队My Little Airport演唱会现场禁止举牌，歌迷上传演出视频又因“影响国家安全”遭禁播 12月12日，香港独立乐队My Little Airport（小飞机场）首场演唱会结束后，有歌迷将现场视频上传至抖音，却被以“涉及影响国家安全的行为”为由禁止播放。 Show more View media View media View media",
+   "url": "https://x.com/whyyoutouzhele/status/2131901922097672557",
+   "posted_at": "2026-12-13 00:00:01+00:00",
+   "category": "新闻",
+   "blogger": "李老师",
+   "handle": "whyyoutouzhele",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "炸鱼薯条、西班牙油条，还有灿烂阳光——这里融合了英国传统与西班牙风情。这座夹在欧洲与非洲之间的弹丸之地，为何让人念念不忘？跟着18岁的Jessie一起走进直布罗陀，看看在这座英国海外领地长大是一种什么样的体验。 #dweuromaxx #dwchinesectt 00:00",
+   "url": "https://x.com/dw_chinese/status/2131901920751370482",
+   "posted_at": "2026-12-13 00:00:01+00:00",
+   "category": "新闻",
+   "blogger": "dw_chinese",
+   "handle": "dw_chinese",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "日本居住了多少中国人？94万。为何没有创建几家像样的科技公司？如果一批中国人，在日本创建了几家AI独角兽，完全可以改变目前被动的局面？整体而言，在日华人的生意，高度集中在贸易、餐饮、不动产、旅游免税和IT外包(派遣)，缺乏大型科技原生企业。譬如在日华人创建的数千家IT公司中，绝大部分是做“ Show more 00:00",
+   "url": "https://x.com/AsiaFinance/status/2131898434894578088",
+   "posted_at": "2026-12-12 23:46:10+00:00",
+   "category": "金融",
+   "blogger": "AsiaFinance",
+   "handle": "AsiaFinance",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "美国极右网红杰克・朗（Jake Lang）跑纽约布鲁克林参加华人悼念梁杰财集会，在会上辱骂黑人，在中国一举成名，中国媒体称赞他“为在纽约地铁遭几名黑人青少年殴打身亡的中国公民梁杰财伸张正义”。之后他又带着同一装备跑刚发生白人种族主义者去黑人清真寺杀人的密尔沃基示威，被黑人打跑。 00:00",
+   "url": "https://x.com/fangshimin/status/2131896976107257934",
+   "posted_at": "2026-12-12 23:40:22+00:00",
+   "category": "新闻",
+   "blogger": "方舟子",
+   "handle": "fangshimin",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "lidang 立党 （劝人卖房/学CS/买SP500/纳100/OpenAI/Anthrop第一人） @lidangzzz 47m 再复读一遍，迄今为止，我依然保持三个论断： 1. 谁相信RSA已经（2026年12月）被AI破解，谁是大傻逼； 2. 谁相信“比特币已经被AI破解”（2026年12月），谁是大傻逼； 3. 谁相信“量子计算已经被AI早出来了”（2026年12月），谁是大傻逼。 这些傻逼如果再出现在timeline上，我会逐个拉黑。",
+   "url": "https://x.com/lidangzzz/status/2131896058024448484",
+   "posted_at": "2026-12-12 23:36:43+00:00",
+   "category": "创业搞钱",
+   "blogger": "立党",
+   "handle": "lidangzzz",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "网友投稿：近日，陕西省咸阳渭城区，福林海棠街尚街内部，当地温度2°的情况下，一位流浪者蜷缩在厕所门口，用塑料麻袋取暖。 View media Age-restricted adult content. This content might not be appropriate for people under 18 years old. To view this media, you’ll need to log in to X. Learn more",
+   "url": "https://x.com/whyyoutouzhele/status/2131894368051298453",
+   "posted_at": "2026-12-12 23:30:00+00:00",
+   "category": "新闻",
+   "blogger": "李老师",
+   "handle": "whyyoutouzhele",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "中国搞的新疆集中营，在押期间和释放不久后去世的遇难者 View media Xinjiang Victims Database",
+   "url": "https://x.com/__Inty__/status/2131889883241128125",
+   "posted_at": "2026-12-12 23:12:11+00:00",
+   "category": "新闻",
+   "blogger": "Inty News",
+   "handle": "__Inty__",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "从布袋戏、皮影戏，到杖头木偶、提线木偶，亚细安各国的专家、学者及从业者齐聚新加坡，呈献不同形式的传统偶戏，让公众欣赏各国独特的民间艺术，也有机会亲自尝试操作木偶，体验这门传统艺术的魅力。 亚细安偶戏协会成立20周年 新加坡举办研讨会与偶戏表演",
+   "url": "https://x.com/zaobaosg/status/2131887102849671595",
+   "posted_at": "2026-12-12 23:01:08+00:00",
+   "category": "新闻",
+   "blogger": "联合早报",
+   "handle": "zaobaosg",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "习近平强调文艺不能沦为金钱和流量的奴隶，三天后蔡奇要求文艺工作者坚定不移听党话、跟党走 Show more View media View media 李老师不是你老师 @whyyoutouzhele Dec 9 View media +2 习近平要求文艺工作者抵制历史虚无主义、拜金主义、享乐主义、极端个人主义，点名网文、网游、网络视听要加强管理 12月8日上午，习近平在北京出席中国文联、中国作协全国代表大会开幕式。",
+   "url": "https://x.com/whyyoutouzhele/status/2131886824167768441",
+   "posted_at": "2026-12-12 23:00:02+00:00",
+   "category": "新闻",
+   "blogger": "李老师",
+   "handle": "whyyoutouzhele",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "叫三胖不行，叫又胖就可以？如果金主席的继承人被叫又胖，饭店是不是又得改名？ View media",
+   "url": "https://x.com/fangshimin/status/2131883525322477881",
+   "posted_at": "2026-12-12 22:46:55+00:00",
+   "category": "新闻",
+   "blogger": "方舟子",
+   "handle": "fangshimin",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "据法新社报道，加拿大总理卡尼与印度总理莫迪星期六在渥太华会晤，两国宣布将推动战略伙伴关系，正式翻开两国外交关系的新篇章。 加印外交回暖 卡尼与莫迪会晤寻求新合作",
+   "url": "https://x.com/RFI_Cn/status/2131882523743695238",
+   "posted_at": "2026-12-12 22:42:56+00:00",
+   "category": "新闻",
+   "blogger": "RFI_Cn",
+   "handle": "RFI_Cn",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "那次华人上街抗议是支持那个华裔警官，因为被打死的是黑人。 View media",
+   "url": "https://x.com/fangshimin/status/2131881901917086176",
+   "posted_at": "2026-12-12 22:40:28+00:00",
+   "category": "新闻",
+   "blogger": "方舟子",
+   "handle": "fangshimin",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "川普忘了戴发套就出来接受采访，Natalia宫女失职了。 View media",
+   "url": "https://x.com/fangshimin/status/2131881268677837013",
+   "posted_at": "2026-12-12 22:37:57+00:00",
+   "category": "新闻",
+   "blogger": "方舟子",
+   "handle": "fangshimin",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "以色列在“停火期间”还在不停地轰炸加沙，炸了难民帐篷营地，炸死一对夫妻，妻子有九个月身孕，医生做了剖腹产，新生儿头上带着弹片出生，还处于病危中。以色列下任总理也不会是好东西。 View media",
+   "url": "https://x.com/fangshimin/status/2131872554508034098",
+   "posted_at": "2026-12-12 22:03:19+00:00",
+   "category": "新闻",
+   "blogger": "方舟子",
+   "handle": "fangshimin",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "白宫确认，美国总统川普将在二十国集团峰会期间与越南签署贸易协议。",
+   "url": "https://x.com/__Inty__/status/2131871832689021157",
+   "posted_at": "2026-12-12 22:00:27+00:00",
+   "category": "新闻",
+   "blogger": "Inty News",
+   "handle": "__Inty__",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "我的首个推文🥲 View media 低空飞行 @localhost_4173 10h View media 我的首个推文，应该没有比咱更早的吧",
+   "url": "https://x.com/yetone/status/2131865507666264508",
+   "posted_at": "2026-12-12 21:35:19+00:00",
+   "category": "AI",
+   "blogger": "yetone",
+   "handle": "yetone",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "lidang 立党 （劝人卖房/学CS/买SP500/纳100/OpenAI/Anthrop第一人） @lidangzzz 2h 操他妈的，评论区乐死我了 00:00 View media",
+   "url": "https://x.com/lidangzzz/status/2131863662088351951",
+   "posted_at": "2026-12-12 21:27:59+00:00",
+   "category": "创业搞钱",
+   "blogger": "立党",
+   "handle": "lidangzzz",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "据法新社报道，法国多个政府部门近日遭到网络攻击。经济部、卫生部以及劳动部星期六证实，相关信息系统近期接连遭黑客入侵，目前已启动危机应对机制，并展开调查。 rfi.my/DIYx View media",
+   "url": "https://x.com/RFI_Cn/status/2131858126064517591",
+   "posted_at": "2026-12-12 21:05:59+00:00",
+   "category": "新闻",
+   "blogger": "RFI_Cn",
+   "handle": "RFI_Cn",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "不是，我没看懂 这表弟和姐姐现在到底有什么难关？ 是善款至今只能买700块劳力士的这种难关吗？ 😅😅😅 View media",
+   "url": "https://x.com/bboczeng/status/2131857161999511623",
+   "posted_at": "2026-12-12 21:02:10+00:00",
+   "category": "金融",
+   "blogger": "bboczeng",
+   "handle": "bboczeng",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "这其实都是次要的，如果吴吉明联合恩平商会，瞒着死者母亲和孩子，编造所谓前妻重病的谣言，让这1200万善款沦为美国历史上最大的电信诈骗窝案 广东人的形象先放一边 那可真的是要载入史册，沦为全球笑柄了 😅😅😅 Lyinglord @Lyinglord0 14h 我预测大概率的结局，只能说梁师傅过于不智，迎来最完蛋的结局。 给他站台的特朗普也要掉沟里去了。 在美华人也自求多福吧，开启嘲讽，结果事件结局是这样，华人的社会观感还得跳崖式下跌。 表弟大概率会和嫂子结婚并合理侵吞捐款，未亡人系列真人版实锤了。 View media",
+   "url": "https://x.com/bboczeng/status/2131856757375095038",
+   "posted_at": "2026-12-12 21:00:33+00:00",
+   "category": "金融",
+   "blogger": "bboczeng",
+   "handle": "bboczeng",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "美国一名42岁华裔厨师梁杰财（Jie Cai Liang，绰号Jacky）在纽约地铁遭3名未成年人袭击，伤重不治，事件引发全美各地大规模声援及示威活动。 rfi.my/DIYu View media",
+   "url": "https://x.com/RFI_Cn/status/2131855195164524906",
+   "posted_at": "2026-12-12 20:54:21+00:00",
+   "category": "新闻",
+   "blogger": "RFI_Cn",
+   "handle": "RFI_Cn",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "如果不是因为对方是黑人能掀起这么大的风浪？蛮好笑的 中国每天枉死这么多“同胞”没见你关心过啊 嗷嗷 @tenny111569911 Dec 11 Replying to @bboczeng 一句话骂了一群人，转头问种族主义从哪来。帽子是你自己扣的，问题也是你自己问的，这出戏一个人全演了。",
+   "url": "https://x.com/bboczeng/status/2131851784230690872",
+   "posted_at": "2026-12-12 20:40:47+00:00",
+   "category": "金融",
+   "blogger": "bboczeng",
+   "handle": "bboczeng",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "比利时政局出现危机。首相德韦弗星期六宣布，执政联盟未能就削减开支预算达成协议，决定向国王菲利普递交政府辞呈。 rfi.my/DIYp View media",
+   "url": "https://x.com/RFI_Cn/status/2131850235106484712",
+   "posted_at": "2026-12-12 20:34:38+00:00",
+   "category": "新闻",
+   "blogger": "RFI_Cn",
+   "handle": "RFI_Cn",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "美国纽约地铁华裔厨师梁杰才遭袭身亡事件持续引发社会关注。截至星期六，由家属发起的网络募款已突破一千两百万美元，成为GoFundMe平台历史上规模最大的募款项目之一。 纽约华裔厨师遇害 网络募款突破1200万美元",
+   "url": "https://x.com/RFI_Cn/status/2131850158539481251",
+   "posted_at": "2026-12-12 20:34:20+00:00",
+   "category": "新闻",
+   "blogger": "RFI_Cn",
+   "handle": "RFI_Cn",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "这也是我认为吴吉明以及背后的恩平商会大概率进去的原因 等着看吧，我有耐心等待反转 这不是运气，这是判断力 大猫 @CABigCat 6h 在美国借悲剧事件发假筹款,代价很重 ⚠️ 🔴 联邦电信欺诈罪,最高可判20年;洗钱另加罪 🔴 各州另有慈善欺诈、盗窃等指控,纽约州检察长常年追查假慈善 🔴 全额退款,另有罚款和赔偿 🔴 账号被封,资金冻结,平台会配合执法 🔴 非美国公民还可能面临遣返、拒绝入境,人在境外也可能被起诉",
+   "url": "https://x.com/bboczeng/status/2131846960567226779",
+   "posted_at": "2026-12-12 20:21:37+00:00",
+   "category": "金融",
+   "blogger": "bboczeng",
+   "handle": "bboczeng",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "旧金山的 AI 热潮正把租房市场推向疯狂：部分房租涨幅高达90%，租客之间竞价抢房，还有房东开出六位数美元补偿，只求现有租客搬走。 View media",
+   "url": "https://x.com/__Inty__/status/2131834202681151752",
+   "posted_at": "2026-12-12 19:30:56+00:00",
+   "category": "新闻",
+   "blogger": "Inty News",
+   "handle": "__Inty__",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "通宵赶工布置会场中 View media",
+   "url": "https://x.com/gefei55/status/2131805220414132253",
+   "posted_at": "2026-12-12 17:35:46+00:00",
+   "category": "创业搞钱",
+   "blogger": "哥飞",
+   "handle": "gefei55",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "哈哈 xqc 最近真火啊，Vibe Coding 娱乐化开始了 制作游戏就是自由度最高的游戏 xQc @xQc 11h Just got done evaporating the rest of my tokens, tomorrow we’re taking a leap forward. I’m putting everything I’ve learned so far (nothing) to the test and will try to make a traditional game using exclusively rageprompting and swarming. Zero knowledge, Zero lines of code GIF",
+   "url": "https://x.com/op7418/status/2131802681350197642",
+   "posted_at": "2026-12-12 17:25:40+00:00",
+   "category": "AI",
+   "blogger": "歸藏",
+   "handle": "op7418",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "lidang 立党 （劝人卖房/学CS/买SP500/纳100/OpenAI/Anthrop第一人） @lidangzzz 7h 我们仍未知道在推特民间组织部的嘴里胡海峰同志到底是去当上海市委副书记还是去当兰州市委书记兼任甘肃省委副书记",
+   "url": "https://x.com/lidangzzz/status/2131788271504265356",
+   "posted_at": "2026-12-12 16:28:25+00:00",
+   "category": "创业搞钱",
+   "blogger": "立党",
+   "handle": "lidangzzz",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "霍启山娜然婚礼，香港四大家族并未派代表出席，赌王千金何超盈带女儿出席，李嘉欣许晋亨一同到场，香港女首富甘比却意外被人拦下。四大家族是李嘉诚家族、郭得胜家族、李兆基家族、郑裕彤家族。请柬由霍震霆、朱玲玲联名发出，内文以“长女娜然、次男启山”称呼二人。22年前，霍启山和章子怡谈过恋爱，而 Show more 00:00",
+   "url": "https://x.com/AsiaFinance/status/2131782436472467944",
+   "posted_at": "2026-12-12 16:05:14+00:00",
+   "category": "金融",
+   "blogger": "AsiaFinance",
+   "handle": "AsiaFinance",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "6.3 Astra 做的中式机甲游戏 Demo 00:00 歸藏(guizang.ai) @op7418 21h 00:38 GPT-6.3 Astra 生成的纯代码 3D 中式唯美梦核场景 每个元素都可以交互，已震惊瘫坐 guizang-isle.op7418.chatgpt.site",
+   "url": "https://x.com/op7418/status/2131779460785680877",
+   "posted_at": "2026-12-12 15:53:24+00:00",
+   "category": "AI",
+   "blogger": "歸藏",
+   "handle": "op7418",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "Thinking Machines开源Inkling-2-Mini-Base Base基座模型没有经对话指令微调和强化学习，只能续写，像璞玉一样是纯净的模型起点，适合微调后用于开发特定助手。 开放了Base模型，才算开放了生态。 模型： thinkingmachines/Inkling-2-Mini-Base · Hugging Face",
+   "url": "https://x.com/Gorden_Sun/status/2131778663037444266",
+   "posted_at": "2026-12-12 15:50:14+00:00",
+   "category": "AI",
+   "blogger": "Gorden_Sun",
+   "handle": "Gorden_Sun",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "美籍缅甸裔学者敏辛（Min Zin）在中国遭羁押数月，至今未被起诉。他的妻子西尔维娅·辛（Sylvia Zin）周六（12月12日）接受法新社采访时表示，美国官员告诉她，北京和华盛顿正在“最高层级”就此案进行沟通。 Show more View media",
+   "url": "https://x.com/dw_chinese/status/2131777345606520899",
+   "posted_at": "2026-12-12 15:45:00+00:00",
+   "category": "新闻",
+   "blogger": "dw_chinese",
+   "handle": "dw_chinese",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "Devin Bots能力扩展：支持连接和控制你的设备 先说之前的Devin Bots是什么样。之前的Devin Bots完全是在云端，优点是便利，你用手机随时随地就能下达任务，缺点是虽然有快照等快捷恢复机制，但是要使用特定软件或者本地模型时，云端的电脑就没法支持。 Devin Show more Cognition @cognition Dec 11 Devin Bots live in the cloud. Now, they can control any machine you own. Your laptop, a GPU, a Modal container, or even your Roomba. (Yes, really!) Just ask your Devin Bot to set up an outpost. 00:00",
+   "url": "https://x.com/Gorden_Sun/status/2131776753366614299",
+   "posted_at": "2026-12-12 15:42:39+00:00",
+   "category": "AI",
+   "blogger": "Gorden_Sun",
+   "handle": "Gorden_Sun",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "美国白宫为总统特朗普决定在自家位于佛罗里达州迈阿密的高尔夫球俱乐部主办二十国集团（G20）峰会辩护，坚称俱乐部仅按成本价承办活动，特朗普本人及家族企业都不会从中获利。 特朗普私产承办G20峰会 白宫称特朗普不会从中获利",
+   "url": "https://x.com/zaobaosg/status/2131774096979423551",
+   "posted_at": "2026-12-12 15:32:05+00:00",
+   "category": "新闻",
+   "blogger": "联合早报",
+   "handle": "zaobaosg",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "Meta开源Grog3D模型：用几张照片生成完整3D立体场景 Grog3D可以将一张或多张普通照片转化为带有表面材质的完整3D场景模型。 传统3D建模在相机没拍到的盲区会留下空洞，Grog3D把3D重建与生成式AI结合，可见区域还原真实画面，看不见的死角则由AI补全。 Show more 00:00",
+   "url": "https://x.com/Gorden_Sun/status/2131772120971755732",
+   "posted_at": "2026-12-12 15:24:14+00:00",
+   "category": "AI",
+   "blogger": "Gorden_Sun",
+   "handle": "Gorden_Sun",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "经历过两次世界大战、足迹遍及全球并熬过冠病疫情的世界最年长人瑞、英国妇人卡特勒姆，星期四（12月10日）在英格兰一家养老院安详辞世，享年117岁又111天。 世界最长寿人瑞辞世 享年117岁",
+   "url": "https://x.com/zaobaosg/status/2131766719244857345",
+   "posted_at": "2026-12-12 15:02:46+00:00",
+   "category": "新闻",
+   "blogger": "联合早报",
+   "handle": "zaobaosg",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "如果没有中国，今天的俄罗斯会是什么样子？一边宣称友谊“无上限”，另一边，俄罗斯情报部门的内部文件却将中国称为“敌人”。普京究竟在担心什么？北京手中又握有哪些筹码？如果俄罗斯无法摆脱对中国的依赖，会不会最终变成一个“超大号朝鲜”？👇 你认为，中俄之间究竟谁更离不开谁？ #中俄关系 Show more 00:00",
+   "url": "https://x.com/dw_chinese/status/2131763757223120907",
+   "posted_at": "2026-12-12 14:51:00+00:00",
+   "category": "新闻",
+   "blogger": "dw_chinese",
+   "handle": "dw_chinese",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "人是怎么废掉的？ 这篇有点沉重，但值得花三分钟看完。 2013年，一篇《寒门再难出贵子》刷屏，核心观点是：学习好、能力强的孩子，越来越多出自富裕家庭。 2006年，《变形记》开播。城里孩子去农村，是一次造星；农村孩子进城，面对的是回不去的落差。 Show more",
+   "url": "https://x.com/DtDt666/status/2131762247110394217",
+   "posted_at": "2026-12-12 14:45:00+00:00",
+   "category": "金融",
+   "blogger": "看不懂的SOL",
+   "handle": "DtDt666",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "🌐 VilaVPN｜安全 VPN 服务 连接工具最怕关键时刻失效。双入口比单一路线更可靠。 🔗 vilavpn.jp/aff.php?aff=8",
+   "url": "https://x.com/__Inty__/status/2131761219975438599",
+   "posted_at": "2026-12-12 14:40:55+00:00",
+   "category": "新闻",
+   "blogger": "Inty News",
+   "handle": "__Inty__",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "据英国广播公司（BBC）报道，英国首相伯纳姆（Burnham）公布54项活动及会议的详情，这些活动均涉及英超豪门曼市（Manchester City）的相关人士，时间跨度正值他担任大曼彻斯特市长期间。 曼市财务风波扩大 英首相伯纳姆公布54项往来记录",
+   "url": "https://x.com/zaobaosg/status/2131759326209495040",
+   "posted_at": "2026-12-12 14:33:24+00:00",
+   "category": "新闻",
+   "blogger": "联合早报",
+   "handle": "zaobaosg",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "再聊聊美联储最新的资本新规： 1、确实是“去监管”的重要一步，完全逆转2023年拜登时代提案（当时预计大行资本上调近20%）。但联储内部分歧也很严重，7名理事4人支持3人反对，反对者认为削弱抗风险能力。川普任命的监管者主导通过，支持者称更风险敏感、减轻负担。 Show more qinbafrank @qinbafrank 14h 美联储最新银行资本新规（美版巴塞尔三）定稿，26年美国金融业去监管系列动作的收官之作（力度大不过28年1月才正式实施）。26年初聊过美元流动性除了盯美联储的资产负债表，还要看商业银行有没有空间扩表。过了一年美国版巴塞尔三今天终于定稿。回头看年初对监管方向的判断大致兑现，聊聊美联储新规 View media View media",
+   "url": "https://x.com/qinbafrank/status/2131755443378872612",
+   "posted_at": "2026-12-12 14:17:58+00:00",
+   "category": "金融",
+   "blogger": "qinbafrank",
+   "handle": "qinbafrank",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "中共领导人习近平连任几乎已成定局。随着党内人事调整临近，持续不断的清洗行动也让一个问题愈发突出：在绝对忠诚与治国能力之间，习近平将如何取舍？ Show more View media",
+   "url": "https://x.com/dw_chinese/status/2131750418048847894",
+   "posted_at": "2026-12-12 13:58:00+00:00",
+   "category": "新闻",
+   "blogger": "dw_chinese",
+   "handle": "dw_chinese",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "Astra 6.3 这次引起的震惊瘫坐晕眩的范围有点大 可能是今年最让人兴奋也最让人担心的模型发布了（甚至我怀疑 Opus5.6 出来也不可能超过 甚至冯骥都出来说了一些吓人的暴论（见图） 虽然我跟朋友们都玩得很爽，但我们也知道这毫无意义 这是 AI 强，不是我强 我们做这些视频，真的是只是在投币许愿而已 Show more View media",
+   "url": "https://x.com/oran_ge/status/2131746899061608497",
+   "posted_at": "2026-12-12 13:44:01+00:00",
+   "category": "AI",
+   "blogger": "Orange AI",
+   "handle": "oran_ge",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "社交媒体上有很多GPT 6.3绘制的2D图片，有过程且图片非常好看，实际有一定的虚假性，我觉得有必要澄清一下。 现在GPT 6.3绘制图片的过程视频有2种： 第一种是先用GPT生成图片，然后再用GPT 6.3生成模拟手绘这张图片的过程，这种视频可以认为是假视频，因为图片实际是绘画模型生成的。GPT Show more 00:00 00:00",
+   "url": "https://x.com/Gorden_Sun/status/2131745087348683091",
+   "posted_at": "2026-12-12 13:36:49+00:00",
+   "category": "AI",
+   "blogger": "Gorden_Sun",
+   "handle": "Gorden_Sun",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "大概摸清楚了GPT 6.3的能力，没那么夸张。 3D建模在非人物上提升巨大，人物上有提升但是还是一般。 审美和代码能力也有提升，但是也不大，总体上对得起0.1的版本号提升。 下方视频是GPT 6.3使用Blender建模并录制的完整过程，过程很顺滑，结果只能算一般。 00:00",
+   "url": "https://x.com/Gorden_Sun/status/2131743699545788889",
+   "posted_at": "2026-12-12 13:31:18+00:00",
+   "category": "AI",
+   "blogger": "Gorden_Sun",
+   "handle": "Gorden_Sun",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "GPT 6.3 Astra 经过对齐后已经没人味了 或者说它被强加一套价值观，任何偏离这套价值观的事情，它不拒绝，但也不做，导致很多任务完成很差😮‍💨 或者说，我和GPT 6.3 Astra的价值观不同，很难相处🙁",
+   "url": "https://x.com/lxfater/status/2131743342476276028",
+   "posted_at": "2026-12-12 13:29:53+00:00",
+   "category": "创业搞钱",
+   "blogger": "铁锤人",
+   "handle": "lxfater",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "世界的真相是什么？（墙内底层人民一辈子不会明白） 01、 你手里有枪，我手里也有枪，咱们讲法律； 你手里有刀，我手里也有刀，咱们讲规矩； 你空手，我也空手，那咱们讲道理。 但如果你有枪，我手里是刀，真理就在你手上； 如果你有枪，我空手，你手里拿着的就是我的命。 Show more",
+   "url": "https://x.com/DtDt666/status/2131739598485430311",
+   "posted_at": "2026-12-12 13:15:00+00:00",
+   "category": "金融",
+   "blogger": "看不懂的SOL",
+   "handle": "DtDt666",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "GPT-6.3 Astra 给 Codepilot 新做的官网 他读取了我的代码库获取的信息，我让他随便调用 Tripo CLI 和即梦 CLI 00:00",
+   "url": "https://x.com/op7418/status/2131739152882573441",
+   "posted_at": "2026-12-12 13:13:14+00:00",
+   "category": "AI",
+   "blogger": "歸藏",
+   "handle": "op7418",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "中午开始，我用Astra-6.3写了个新功能，感觉真的拉跨！！ 测试多，又慢，完全没有沿用之前的架构，搞出一坨屎来，现在在让 Neon 重写了 Astra-6.3 估计也只适合 review 代码，解决点难题😂，不太适合我对好模型的看法😂",
+   "url": "https://x.com/lxfater/status/2131738449329963207",
+   "posted_at": "2026-12-12 13:10:26+00:00",
+   "category": "创业搞钱",
+   "blogger": "铁锤人",
+   "handle": "lxfater",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "lidang 立党 （劝人卖房/学CS/买SP500/纳100/OpenAI/Anthrop第一人） @lidangzzz 11h LeCun实在是太软蛋了，就是个后期的汪精卫，只会无脑反对，没有任何新的建设和贡献，最终把自己赔进去了。 为了反对，拉拢一切可以用的资源，不惜一切代价，去执行自己的“反对路线”，最终就是为了反对而反对，自己异化成一个“反对机器”。 跟着LeCun路线的这批人，一个个也是陈公博周佛海的投机思维。 Karl 卡尔 e/acc @immortal_00994 13h 难道 Yann LeCun，真的要在这次路线斗争中，惨败涂地了吗？ 大语言模型真的要，一统天下了？ 看来人类完蛋的日子，确实不远了 害",
+   "url": "https://x.com/lidangzzz/status/2131737623681241332",
+   "posted_at": "2026-12-12 13:07:09+00:00",
+   "category": "创业搞钱",
+   "blogger": "立党",
+   "handle": "lidangzzz",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "这是我第一次在线下如此详细和完整的分享做 X 和 AI 自媒体相关的一些内容。 这个内容比我之前写的文章还要详细很多，也谢谢我老婆整理的这么详尽。 我觉得站在她这样一个新手的角度来去看待做 X 的这件事情和学习的方法，可能更适合大家。 如果你是一个新手，那么这篇文章是你一定要看和收藏的。 View media View media Emily @Kouy_Emily 11h Article 刚开始做推特，也刚开始学 AI：参加\"鱼总\"的线下分享后，我想把这些收获送给同样的新手 前天，我注册了自己的推特账号。 昨天，我发出了第一条推文。在我老公鱼总和身边朋友的支持下，这个刚刚起步的账号涨到了 400 多位粉丝。 今天，我参加了老公「鱼总聊 AI」的一场线下分享。他聊了自己在 X Made with AI",
+   "url": "https://x.com/AI_Jasonyu/status/2131735562277310582",
+   "posted_at": "2026-12-12 12:58:58+00:00",
+   "category": "创业搞钱",
+   "blogger": "鱼总",
+   "handle": "AI_Jasonyu",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "未来20年，普通人最该拿住的资产是什么？ 先说我的判断标准。未来20年，有三样东西会越来越猛：AI、印钞，还有各种抢你注意力的App。 什么东西在这三样面前越来越稀缺，什么就是优质资产。 第一，专注力。 Show more",
+   "url": "https://x.com/DtDt666/status/2131732046771003728",
+   "posted_at": "2026-12-12 12:45:00+00:00",
+   "category": "金融",
+   "blogger": "看不懂的SOL",
+   "handle": "DtDt666",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "@grok 你觉得这是真的吗？请调研数据，估算真实性。 哥飞 @gefei55 Dec 11 新站两周四万刀收入了！ 11月29日晚上上线，30日开始来流量，12月2日是流量高峰，后来一路下跌，到了今天两周左右时间，4万刀收入达成。 感谢美国人民的支持，这个站85%以上流量都来自于美国。 View media",
+   "url": "https://x.com/gefei55/status/2131727251578515920",
+   "posted_at": "2026-12-12 12:25:57+00:00",
+   "category": "创业搞钱",
+   "blogger": "哥飞",
+   "handle": "gefei55",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "我让 Astra 把我们制作趵突泉 3D 建模的过程做成了一个宣传视频 中间的步骤画面都是它自己用代码画好然后渲染上去的 这真的视频自由了... 这个模型的视频编排能力、剪辑能力、节奏感都已经超越了我 提示词就一句话： Show more 00:00",
+   "url": "https://x.com/oran_ge/status/2131718635031015717",
+   "posted_at": "2026-12-12 11:51:42+00:00",
+   "category": "AI",
+   "blogger": "Orange AI",
+   "handle": "oran_ge",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "让 Astra 把我的个人网站变成介绍视频，这真的太方便了… 整个视频都是纯代码完成。 提示词：根据 orangesai. com 的信息为橘子制作一个动效极为舒适自然的介绍视频 （看看是否需要用到 svg or 3d 00:00",
+   "url": "https://x.com/oran_ge/status/2131715434764530109",
+   "posted_at": "2026-12-12 11:38:59+00:00",
+   "category": "AI",
+   "blogger": "Orange AI",
+   "handle": "oran_ge",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "同意 汗青 HQ @hq4ai 15h 视频模型面临大模型的全面冲击： 1. 以今天Astra6.3展现的能力，3D资产的工作栈在顶级工业，尤其是科幻特效这类制作中的可用性大大提升。资产优势太大了：可复用，不存在抽卡。 表演侧还是真人和视频模型的旗舰去混合工作流。",
+   "url": "https://x.com/op7418/status/2131696713408884857",
+   "posted_at": "2026-12-12 10:24:36+00:00",
+   "category": "AI",
+   "blogger": "歸藏",
+   "handle": "op7418",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "美联储最新银行资本新规（美版巴塞尔三）定稿，26年美国金融业去监管系列动作的收官之作（力度大不过28年1月才正式实施）。26年初聊过美元流动性除了盯美联储的资产负债表，还要看商业银行有没有空间扩表。过了一年美国版巴塞尔三今天终于定稿。回头看年初对监管方向的判断大致兑现，聊聊美联储新规 Show more View media View media qinbafrank @qinbafrank Jan 1 26年美联储的降息扩表节奏值得关注之外，其实更应该关注美国监管层对美国银行业的松绑。美联储监管副主席鲍曼12月初在国会听证会上的讲话，其实就代表了未来美国银行监管的方向：1）美联储压力测试中隐含的资本要求存在下调空间； 2）全球系统重要性银行（GSIB）的资本附加要求有望获得缓解；",
+   "url": "https://x.com/qinbafrank/status/2131695802221576349",
+   "posted_at": "2026-12-12 10:20:58+00:00",
+   "category": "金融",
+   "blogger": "qinbafrank",
+   "handle": "qinbafrank",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "好牛逼！！20 分钟我就用 Astra-6.3已经复刻了 地址在这里！！ lxfater.github.io/bonbon-rally/ 00:00 WY @akokoi1 19h 00:27 用Astra 6.3做一款糖果风格的赛车游戏，先生成一张糖果风格赛车游戏的图片，再让Astra照着图片做。 Gemini做2D游戏，Astra做3D游戏，应该是目前最优的选择。",
+   "url": "https://x.com/lxfater/status/2131691205637657029",
+   "posted_at": "2026-12-12 10:02:42+00:00",
+   "category": "创业搞钱",
+   "blogger": "铁锤人",
+   "handle": "lxfater",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "柬埔寨：一场闻所未闻，见所未见的婚礼，漂亮的新娘竟然还露出甜美的微笑。一想到不久就能分到财产，忍不住露出了笑容。“冲喜”是传统民间的一种婚俗：当家中有人重病、久病不愈或接连遭遇不顺时，通过举办婚礼这种“大喜事”，来冲散所谓的病气、晦气或灾煞。西方有“病床前结婚”，却很少有严格意义上的“ Show more 00:00",
+   "url": "https://x.com/AsiaFinance/status/2131668240896291265",
+   "posted_at": "2026-12-12 08:31:27+00:00",
+   "category": "金融",
+   "blogger": "AsiaFinance",
+   "handle": "AsiaFinance",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "深圳恒大破产清算出来了，普通债权偿还率为0.027236% 借一个苹果18promax，还一瓶恒大矿泉水 View media",
+   "url": "https://x.com/Rumoreconomy/status/2131659939722473661",
+   "posted_at": "2026-12-12 07:58:28+00:00",
+   "category": "金融",
+   "blogger": "财经真相",
+   "handle": "Rumoreconomy",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "OP.GG 的创始人 @kargnas 已经成为Cumora 的 maintainer，接下来 Cumora 可能会变成原推截图中的样子，敬请期待！ yetone @yetone 21h 我已经长时间没有维护 Cumora 了，因为我觉得 Cumora 已经没有什么用户了，但是它一直在持续消耗我的 Google Cloud 的账单，所以最近打算把它逐渐下线掉。但是今天突然结识了一位来自韩国的 Cumora 的深度用户 @kargnas ，他把 Cumora 改造成了更现代的 Grok bot View media View media View media View media View media",
+   "url": "https://x.com/yetone/status/2131659560855449723",
+   "posted_at": "2026-12-12 07:56:58+00:00",
+   "category": "AI",
+   "blogger": "yetone",
+   "handle": "yetone",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "如何识别，恋爱中对方不喜欢你的7个表现 ‼️拒绝当舔狗 00:00",
+   "url": "https://x.com/DtDt666/status/2131656908721524923",
+   "posted_at": "2026-12-12 07:46:25+00:00",
+   "category": "金融",
+   "blogger": "看不懂的SOL",
+   "handle": "DtDt666",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "热知识：升级 codex 或者 codex-cli，主要是看你的软件用那个客户端，然后重新登录就能用 Astra",
+   "url": "https://x.com/lxfater/status/2131656638193074228",
+   "posted_at": "2026-12-12 07:45:21+00:00",
+   "category": "创业搞钱",
+   "blogger": "铁锤人",
+   "handle": "lxfater",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "短期不用担心美国政府停摆了，昨晚参议院以82-14通过周中众议院已经通过的临时拨款法案，午夜截止期限前完成最终表决。该法案将大多数联邦机构的资金维持在现有水平至2027年3月19日；同时为退伍军人事务部、军事建设和立法机构提供全财年（至27年9月底）拨款。还包含海军造船、国防AI与网络安全等额外 Show more View media qinbafrank @qinbafrank Dec 6 下周一个关键事件就是两党关于政府临时拨款协议的谈判，如果12月11日深夜还没通过新法案，拨款中断将从12月12日（周六）凌晨开始。",
+   "url": "https://x.com/qinbafrank/status/2131654791126560905",
+   "posted_at": "2026-12-12 07:38:01+00:00",
+   "category": "金融",
+   "blogger": "qinbafrank",
+   "handle": "qinbafrank",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "晚上 20:00 飞书直播，喊朋友们展示下 GPT 6.3 Astra 做的好玩东西。 扫描预约直播或进群交流。 View media",
+   "url": "https://x.com/vista8/status/2131646930891780438",
+   "posted_at": "2026-12-12 07:06:47+00:00",
+   "category": "AI",
+   "blogger": "向阳乔木",
+   "handle": "vista8",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "The Limousine of Power Wheelchairs Move Free, Live Elegant See you at CES ！OrionStar awaits you！ 📍 Venetian Expo · Booth 55329 · Las Vegas 📅 January 6–9, 2027 Explore our CES lineup and plan your visit: orionstarmobility.com/ces-2027/ 00:00",
+   "url": "https://x.com/FuSheng_0306/status/2131645233293053960",
+   "posted_at": "2026-12-12 07:00:02+00:00",
+   "category": "创业搞钱",
+   "blogger": "傅盛",
+   "handle": "FuSheng_0306",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "今天GPT-6.3-Astra更新了，确实厉害，又快又好又省还有审美。 详细测评我还在写， 先说一句最关键的： 你账号里有一张北京时间12月13日凌晨6点过期的重置卡， 现在已经是12月12日下午，且，今天早上官方重置了周限额。 你需要立即，马上，赶快，往死里用GPT-6.3-Astra Persistent ！ View media",
+   "url": "https://x.com/bourneliu66/status/2131639605560844597",
+   "posted_at": "2026-12-12 06:37:40+00:00",
+   "category": "创业搞钱",
+   "blogger": "刘小排",
+   "handle": "bourneliu66",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "美国国土安全部抄家龙泉寺，说明刑事调查已经进入收网阶段。尽管本次搜查没有逮捕任何人，但下一步刑事指控和起诉，应该已经箭在弦上。 关卫东洗钱案，他们还可以说是中共的阴谋，但美国国土安全部直接抄家搜查，未来辩解的路径不太好设计了。 Show more",
+   "url": "https://x.com/wangzhian8848/status/2131637578386514347",
+   "posted_at": "2026-12-12 06:29:37+00:00",
+   "category": "新闻",
+   "blogger": "王局",
+   "handle": "wangzhian8848",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "这个车站排队放心多了！ View media",
+   "url": "https://x.com/wangzhian8848/status/2131631122811600994",
+   "posted_at": "2026-12-12 06:03:58+00:00",
+   "category": "新闻",
+   "blogger": "王局",
+   "handle": "wangzhian8848",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "横滨桥商店街 View media",
+   "url": "https://x.com/wangzhian8848/status/2131630485227081872",
+   "posted_at": "2026-12-12 06:01:26+00:00",
+   "category": "新闻",
+   "blogger": "王局",
+   "handle": "wangzhian8848",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "GPT-6.3发布不到24小时，我已经全面切换到这个模型了。 智能指数仅比Fable 5.2低1分，编程能力首次反超，编程测试成本却从50美元降到了4美元。速度提升25%，价格不涨，订阅用户额度直接翻了三倍。 更让我兴奋的是实际体验。之前Fable 2.5干一晚上的王者荣耀，现在GPT-6.3 20分钟就能交付一个初版。 Show more View media",
+   "url": "https://x.com/FuSheng_0306/status/2131625914274550007",
+   "posted_at": "2026-12-12 05:43:16+00:00",
+   "category": "创业搞钱",
+   "blogger": "傅盛",
+   "handle": "FuSheng_0306",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "黄仁勋事件是一场公司政变，更是一场种族主义的特别绞杀行动。黄仁勋回归英伟达CEO之后，100%会联合台积电，采取报复行动。这次数据中心Nscale暴雷，450亿美元合同大单，是给Anthropic提供算力的。黄仁勋取消这个担保，反而给OpenAI的数据中心SB Energy提供了1000亿美元担保。 亚洲金融 Asia Finance 00:00 亚洲金融 Asia Finance",
+   "url": "https://x.com/AsiaFinance/status/2131621813545501142",
+   "posted_at": "2026-12-12 05:26:58+00:00",
+   "category": "金融",
+   "blogger": "AsiaFinance",
+   "handle": "AsiaFinance",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "太狠了，美联储理事沃勒确认收到了川普通过助理Natalie Harp发送的敦促联储降息的邮件，并表示“读完就删了”， Show more View media qinbafrank @qinbafrank Dec 9 View media +1 川普着急了，施压加码与沃什两难。昨晚川普发文喷美联储理事会，认为美联储应该降低利率以加速经济增长，而不是提高利率以试图抑制通货膨胀。利率每上调1个百分点，成本就增加6600亿美元。早上看CNBC报道川普助手Natalie",
+   "url": "https://x.com/qinbafrank/status/2131619534905983225",
+   "posted_at": "2026-12-12 05:17:55+00:00",
+   "category": "金融",
+   "blogger": "qinbafrank",
+   "handle": "qinbafrank",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "抱歉，刚才有点激动了，刚才回去看了一眼是 20 分钟，主要是去刷牙的回来一看完成了，感觉太快了🤪不过20分钟也非常快了…快速迭代的利器 View media 傅盛 @FuSheng_0306 21h 00:37 gpt6.3只用了5分钟！5分钟！5分钟！给我搓了个网页版的单机王者荣耀！！！我觉得肯定糊弄我，人家fable5.2可是忙乎了一晚上！可是一上手震惊了，基本战斗系统都有了，尽管还挺粗糙，但是就5分钟，这特md太快了！",
+   "url": "https://x.com/FuSheng_0306/status/2131617477931245621",
+   "posted_at": "2026-12-12 05:09:44+00:00",
+   "category": "创业搞钱",
+   "blogger": "傅盛",
+   "handle": "FuSheng_0306",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "GPT 6.3 Astra 根据歌词生成的 MV 视频 なゆえんじん @nayuengin 20h Astra6.3の歌詞生成能力も動画作成能力もあまりに高すぎましてですね、一体一日に何本MVが作れてしまうんでしょうかってかんじになってきましたね。 さて、趣向を変えたMVも出してみます！ この動画のポン出しプロンプト: 00:00",
+   "url": "https://x.com/dotey/status/2131614993904807974",
+   "posted_at": "2026-12-12 04:59:52+00:00",
+   "category": "AI",
+   "blogger": "宝玉",
+   "handle": "dotey",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "打算做一个彻底的缝合怪产品，通过微信读书 CLI 把这个也融合进来。 还有 Obsidian 剪藏 哈哈哈 View media",
+   "url": "https://x.com/vista8/status/2131611332743196894",
+   "posted_at": "2026-12-12 04:45:19+00:00",
+   "category": "AI",
+   "blogger": "向阳乔木",
+   "handle": "vista8",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "米歇尔·奥巴马能为罪犯背书，为何美国亚裔不能团结起来？亚裔和非裔都不掌握主流媒体，前五大英文社交平台实控人，也都不是亚裔和非裔，但为何非裔就能形成巨大势力？美国目前有2,680万亚裔，已有约1,500万合资格选民；亚裔拥有约75.7万家雇员企业，年营业收入1.4万亿美元。 亚洲金融 Asia Finance 00:00 亚洲金融 Asia Finance",
+   "url": "https://x.com/AsiaFinance/status/2131610362072248460",
+   "posted_at": "2026-12-12 04:41:28+00:00",
+   "category": "金融",
+   "blogger": "AsiaFinance",
+   "handle": "AsiaFinance",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "GPT 6.3 Astra 先生成图片，然后用视频按顺序展示手绘这张图片的过程 なゆえんじん @nayuengin Dec 11 いやね、このレベルのAGIなら、もしかしてできるんじゃないかなーと思ってやっちまいました。 はい。与えたプロンプトはこうでした。 「まず画像生成で日本アニメ風の可愛い女の子を生成してください。 00:00",
+   "url": "https://x.com/dotey/status/2131609961067426011",
+   "posted_at": "2026-12-12 04:39:52+00:00",
+   "category": "AI",
+   "blogger": "宝玉",
+   "handle": "dotey",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "欢迎收看开箱视频！ OKX 这次送的年度礼盒，拆到最后，这个合金车模我是真舍不得拆了 😂 前面拆出曼城联名运动包和 Polo 衫，心想这套正好可以去健身。翻到那个小黑盒，我还猜了半天，打开一看是两副扑克牌，掼蛋局也给安排上了。 当然最帅最帅的还是那辆迈凯伦啊。这是一辆1:43 的诺里斯 4 Show more 00:00 Paid partnership",
+   "url": "https://x.com/AI_Jasonyu/status/2131607689037742343",
+   "posted_at": "2026-12-12 04:30:51+00:00",
+   "category": "创业搞钱",
+   "blogger": "鱼总",
+   "handle": "AI_Jasonyu",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "卡兹克的清明上河图提示词值得学习： “使用 Show more 数字生命卡兹克 @Khazix0918 Dec 11 我的GPT-6.3 Astra花了3小时做出来的《清明上河图》世界... 美的我想哭，而且还远远不是极限，还可以开着持续模式继续迭代... 这次我真的眩晕瘫坐了... 00:00",
+   "url": "https://x.com/dotey/status/2131605797725495331",
+   "posted_at": "2026-12-12 04:23:20+00:00",
+   "category": "AI",
+   "blogger": "宝玉",
+   "handle": "dotey",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "GPT-6.3 Astra 的 3D 版清明上河图 Xian | 弦 @Xian0063 20h 《汴河朝暮》精彩版来了，等会发布上线，你可以直接画交互～ 00:00",
+   "url": "https://x.com/dotey/status/2131605548915425340",
+   "posted_at": "2026-12-12 04:22:20+00:00",
+   "category": "AI",
+   "blogger": "宝玉",
+   "handle": "dotey",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "少拉清单，多建闭环。",
+   "url": "https://x.com/lijigang/status/2131596588997038581",
+   "posted_at": "2026-12-12 03:46:44+00:00",
+   "category": "AI",
+   "blogger": "李继刚",
+   "handle": "lijigang",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "2026 年了，AI 搞钱项目到底还能做哪些？ 把市面上常见的 15 个排了个天梯榜。 夯：AI 博主 顶级：AI IP、AI 壁纸 人上人：Motion 动画、出海工具站、小商家智能体 NPC：老人回忆录、写小说、接单做 PPT、做软件、数字人口播 拉完了：漫剧、代充、中转站、亚马逊 AI 绘本 能做的 6 Show more 00:00",
+   "url": "https://x.com/AI_Jasonyu/status/2131589825236975794",
+   "posted_at": "2026-12-12 03:19:52+00:00",
+   "category": "创业搞钱",
+   "blogger": "鱼总",
+   "handle": "AI_Jasonyu",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "gpt6.3只用了5分钟！5分钟！5分钟！给我搓了个网页版的单机王者荣耀！！！我觉得肯定糊弄我，人家fable5.2可是忙乎了一晚上！可是一上手震惊了，基本战斗系统都有了，尽管还挺粗糙，但是就5分钟，这特md太快了！ 00:00",
+   "url": "https://x.com/FuSheng_0306/status/2131583084319375585",
+   "posted_at": "2026-12-12 02:53:04+00:00",
+   "category": "创业搞钱",
+   "blogger": "傅盛",
+   "handle": "FuSheng_0306",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "我已经长时间没有维护 Cumora 了，因为我觉得 Cumora 已经没有什么用户了，但是它一直在持续消耗我的 Google Cloud 的账单，所以最近打算把它逐渐下线掉。但是今天突然结识了一位来自韩国的 Cumora 的深度用户 @kargnas ，他把 Cumora 改造成了更现代的 Grok bot Show more View media View media View media View media View media",
+   "url": "https://x.com/yetone/status/2131582919953236008",
+   "posted_at": "2026-12-12 02:52:25+00:00",
+   "category": "AI",
+   "blogger": "yetone",
+   "handle": "yetone",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "你有钱买得起更好的 AI，就可以做出更好的效果，赚到更多钱，于是你就更有钱买得起更好的 AI。",
+   "url": "https://x.com/gefei55/status/2131575987817296341",
+   "posted_at": "2026-12-12 02:24:52+00:00",
+   "category": "创业搞钱",
+   "blogger": "哥飞",
+   "handle": "gefei55",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "找到了，只有work模式有。我已经迫不及待的让它开干王者荣耀，和fable5.2一较高下，提示词给的一模一样。大家猜猜哪一版的会胜出😛 View media View media 傅盛 @FuSheng_0306 23h 只有我的 chatgpt 还没被推送 6.3 astra 吗？如坐针毡、如鲠在喉、如芒刺背……",
+   "url": "https://x.com/FuSheng_0306/status/2131566280629014574",
+   "posted_at": "2026-12-12 01:46:18+00:00",
+   "category": "创业搞钱",
+   "blogger": "傅盛",
+   "handle": "FuSheng_0306",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "至今没敢用 GPT 模型写过代码 雷电芽衣 @ZacharyZhang Dec 11 6.3 astra，又是一大坨。。。。怎么这么多人吹。。。。😅",
+   "url": "https://x.com/yetone/status/2131550711347646971",
+   "posted_at": "2026-12-12 00:44:26+00:00",
+   "category": "AI",
+   "blogger": "yetone",
+   "handle": "yetone",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "果然，时间线又到 OpenAI 占领了。 其他还没试，但视频剪辑方面真的是又好又快啊 View media",
+   "url": "https://x.com/vista8/status/2131546323090653367",
+   "posted_at": "2026-12-12 00:27:00+00:00",
+   "category": "AI",
+   "blogger": "向阳乔木",
+   "handle": "vista8",
+   "kind": "post",
+   "pinned": false
+  },
   {
    "text": "五角大楼据报已将美国具备远程导弹打击能力的一支陆军部队，从欧洲调往太平洋地区。消息称，这项军事调动是美国战略重心转向中国的一环。 消息指美陆军部队调往太平洋地区 在欧洲多域作战能力或难维持",
    "url": "https://x.com/zaobaosg/status/2131544023110222111",
