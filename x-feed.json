@@ -1,7 +1,887 @@
 {
- "generated_at": "2026-12-19T01:48:12.243Z",
- "count": 1077,
+ "generated_at": "2026-12-20T01:48:04.296Z",
+ "count": 1089,
  "posts": [
+  {
+   "text": "我发现，人最宝贵的事，就是给自己一些刻骨铭心的回忆 不管是悲剧，还是喜剧 有了这些回忆 你才会发现，自己的生命是真的 而不只是一次可有可无的仿真",
+   "url": "https://x.com/bboczeng/status/2134441572905484646",
+   "posted_at": "2026-12-20 00:11:41+00:00",
+   "category": "金融",
+   "blogger": "bboczeng",
+   "handle": "bboczeng",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "2027年，AI能有10倍加速？幻觉。硅谷投资大佬 @eladgil 预言：99%的人觉得生活照旧，1%的人靠AI翻身解放。这是生成的一个以隐藏的猎豹为主题的节日视觉错觉图。说实话，杨立昆 @ylecun 比较实在：大语言模型LLM的智能，距离人类水平还差得远，甚至连猫的水平都没达到，尤其是在物理世界。 Show more 00:12",
+   "url": "https://x.com/AsiaFinance/status/2134440277133955213",
+   "posted_at": "2026-12-20 00:06:32+00:00",
+   "category": "金融",
+   "blogger": "AsiaFinance",
+   "handle": "AsiaFinance",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "罗马尼亚总统指责俄罗斯在黑海发动无人机袭击，击中三艘商船，导致其中一艘起火，一人失踪。 罗马尼亚指俄在黑海发动无人机袭击 击中三艘商船",
+   "url": "https://x.com/zaobaosg/status/2134439199801512433",
+   "posted_at": "2026-12-20 00:02:15+00:00",
+   "category": "新闻",
+   "blogger": "联合早报",
+   "handle": "zaobaosg",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "有人问，看我之前发过的一张图，大盘是不是会先去新高之后再跌？ 因为从那张图里看，好像是要去新高摸一… Subscribe to unlock",
+   "url": "https://x.com/bboczeng/status/2134438900739531047",
+   "posted_at": "2026-12-20 00:01:04+00:00",
+   "category": "金融",
+   "blogger": "bboczeng",
+   "handle": "bboczeng",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "你现在知道为什么香港老百姓这么腻歪大陆游客了吧？ （视频里恰恰是素质最低的江浙沪人） 00:16",
+   "url": "https://x.com/lidangzzz/status/2134438683793121550",
+   "posted_at": "2026-12-20 00:00:12+00:00",
+   "category": "创业搞钱",
+   "blogger": "立党",
+   "handle": "lidangzzz",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "三艘商船黑海遇袭 罗马尼亚谴责俄罗斯 三艘商船黑海遇袭 罗马尼亚谴责俄罗斯",
+   "url": "https://x.com/RFI_Cn/status/2134437588857499649",
+   "posted_at": "2026-12-19 23:55:51+00:00",
+   "category": "新闻",
+   "blogger": "RFI_Cn",
+   "handle": "RFI_Cn",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "整个存储，也就MU反弹比较像样，确实是最强的 不仅构建出了lower high，也有要突破阻力的意思 但我是不会买的。 实在是想买个股的，可以去定投AI Labs三巨头， 具体可以在我们的“个股赌博”群里讨论 谢谢大家 View media",
+   "url": "https://x.com/bboczeng/status/2134436702055993634",
+   "posted_at": "2026-12-19 23:52:20+00:00",
+   "category": "金融",
+   "blogger": "bboczeng",
+   "handle": "bboczeng",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "试了一下OpenAI逆向全家设备，发现他果然就是路边一条狗 一下子说跑不了代码，一下子说自己没有权限，一下子又说不好意思我错了 真的是狗都不用 天天整这些花里胡哨的，真的要帮人jailbreak的时候又不行了？ 这就是资本主义，是吧？ 😂😂😂",
+   "url": "https://x.com/bboczeng/status/2134435876352696819",
+   "posted_at": "2026-12-19 23:49:03+00:00",
+   "category": "金融",
+   "blogger": "bboczeng",
+   "handle": "bboczeng",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "一件长袍能气死中国？——『沙丘3』首映被取消引爆热议 一件长袍能气死中国？——『沙丘3』首映被取消引爆热议",
+   "url": "https://x.com/RFI_Cn/status/2134433076956762302",
+   "posted_at": "2026-12-19 23:37:56+00:00",
+   "category": "新闻",
+   "blogger": "RFI_Cn",
+   "handle": "RFI_Cn",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "西班牙国营铁路公司（Renfe）遭到网络攻击，导致客户个人资料外泄。 西班牙国营铁路公司遭网攻 客户个资外泄",
+   "url": "https://x.com/zaobaosg/status/2134431341252846004",
+   "posted_at": "2026-12-19 23:31:02+00:00",
+   "category": "新闻",
+   "blogger": "联合早报",
+   "handle": "zaobaosg",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "德国电动汽车购车补贴：约四分之一获补贴汽车来自中国 德国电动汽车购车补贴：约四分之一获补贴汽车来自中国",
+   "url": "https://x.com/RFI_Cn/status/2134428459653120087",
+   "posted_at": "2026-12-19 23:19:35+00:00",
+   "category": "新闻",
+   "blogger": "RFI_Cn",
+   "handle": "RFI_Cn",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "只因影片服装设计师提了一句：男主角保罗长袍的设计灵感来自达赖喇嘛，点映被撤了，首映礼被一锅端了，网上炸开了锅：“又来了，又‘辱华’了”！这不就像上次姆巴佩那个“独裁者”的梗一样，无非就是一个无心的笑话。硬弄成一个辱华事件 ! 06:02",
+   "url": "https://x.com/RFI_Cn/status/2134426599336341758",
+   "posted_at": "2026-12-19 23:12:11+00:00",
+   "category": "新闻",
+   "blogger": "RFI_Cn",
+   "handle": "RFI_Cn",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "乌克兰过去10年崛起为欧洲最大的电信诈骗之都。 AI深伪假扮安全局行骗 乌克兰崛起为欧洲最大电诈之都",
+   "url": "https://x.com/zaobaosg/status/2134424048809414850",
+   "posted_at": "2026-12-19 23:02:03+00:00",
+   "category": "新闻",
+   "blogger": "联合早报",
+   "handle": "zaobaosg",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "塞尔维亚炸药工厂爆炸 美情报部门指俄军事情报机构涉嫌幕后策划 塞尔维亚炸药工厂爆炸 美情报部门指俄军事情报机构涉嫌幕后策划",
+   "url": "https://x.com/RFI_Cn/status/2134422679885168795",
+   "posted_at": "2026-12-19 22:56:37+00:00",
+   "category": "新闻",
+   "blogger": "RFI_Cn",
+   "handle": "RFI_Cn",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "呜呜呜呜呜欧至冬女皇好伟大，弄了个超级大招，集齐了七个神之心的能量和第三降临着的能量，一箭射死了天理的那个玩偶，天理当场现身赔礼道歉，说自己太鲁莽了，给提瓦特人磕一个，原神就大结局了！！！！！！",
+   "url": "https://x.com/lidangzzz/status/2134418292211359892",
+   "posted_at": "2026-12-19 22:39:11+00:00",
+   "category": "创业搞钱",
+   "blogger": "立党",
+   "handle": "lidangzzz",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "《原神》大结局了，想哭",
+   "url": "https://x.com/lidangzzz/status/2134408546489954687",
+   "posted_at": "2026-12-19 22:00:27+00:00",
+   "category": "创业搞钱",
+   "blogger": "立党",
+   "handle": "lidangzzz",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "再次说明，中国宪法就是一个擦屁股纸！ 李老师不是你老师 @whyyoutouzhele 15h 新疆取消维吾尔语与汉语在公务活动中具有同等效力的规定 2027年1月1日起，新疆将正式施行新版《新疆维吾尔自治区语言文字工作条例》。 新条例删除了自治区自治机关执行公务时必须同时使用汉语和维吾尔语的规定，改为根据公务需要，“可以”同时使用少数民族语言文字。 View media View media View media View media",
+   "url": "https://x.com/__Inty__/status/2134394915673014585",
+   "posted_at": "2026-12-19 21:06:17+00:00",
+   "category": "新闻",
+   "blogger": "Inty News",
+   "handle": "__Inty__",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "美国总统川普要求约翰·所罗门和他的团队留任到2027年1月28日，完成白宫政府透明度工作组（The White House Government Transparency Task Force）的工作。川普说，由威尔·沙夫带领的法律团队将在假期推进一批敏感文件的解密，准备在未来几周公开。 Show more View media",
+   "url": "https://x.com/__Inty__/status/2134393915918676194",
+   "posted_at": "2026-12-19 21:02:19+00:00",
+   "category": "新闻",
+   "blogger": "Inty News",
+   "handle": "__Inty__",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "万斯：“我们每后退一步，就转过身来向前迈出三步。”所以总共后退四步？ 00:10",
+   "url": "https://x.com/fangshimin/status/2134392225891279358",
+   "posted_at": "2026-12-19 20:55:36+00:00",
+   "category": "新闻",
+   "blogger": "方舟子",
+   "handle": "fangshimin",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "冰之女皇解除了所有丘丘人的诅咒，那我还怎么刷材料，我操",
+   "url": "https://x.com/lidangzzz/status/2134392084312289576",
+   "posted_at": "2026-12-19 20:55:02+00:00",
+   "category": "创业搞钱",
+   "blogger": "立党",
+   "handle": "lidangzzz",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "万斯：“我那五个月大的小宝宝，他根本不知道我们在谈论什么，刚才碰到了我的头。毕竟五个月大的孩子对身体的控制能力还不太好。就在那一刻，我对美利坚合众国油然而生出一股强烈的感激之情。”听众掌声雷动：“美国！美国！美国！”",
+   "url": "https://x.com/fangshimin/status/2134391020301475948",
+   "posted_at": "2026-12-19 20:50:48+00:00",
+   "category": "新闻",
+   "blogger": "方舟子",
+   "handle": "fangshimin",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "世界最佳美食城市：东京、巴黎、伊斯坦布尔、罗马、那不勒斯、维也纳、利马、博洛尼亚、墨西哥城、马德里。中国入选的城市：33. 香港，54. 广州，56.上海，70. 成都，82. 西安，83. 北京 View media",
+   "url": "https://x.com/fangshimin/status/2134389825029705944",
+   "posted_at": "2026-12-19 20:46:03+00:00",
+   "category": "新闻",
+   "blogger": "方舟子",
+   "handle": "fangshimin",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "荷兰和丹麦交给乌克兰的43架F-16战机，目前能出动的不到10架。20多架还在比利时维修，缺零件，原定12周的维修最长拖到40周。荷兰打算接手一部分维修，加快进度。 战机和空对空导弹都缺，但乌军的F-16仍击落了约40%的俄军喷气式无人机，对俄军巡航导弹的击落比例最高达80%。 View media",
+   "url": "https://x.com/__Inty__/status/2134386488435507454",
+   "posted_at": "2026-12-19 20:32:48+00:00",
+   "category": "新闻",
+   "blogger": "Inty News",
+   "handle": "__Inty__",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "美国国会几乎一致通过《爱泼斯坦档案透明法案2》，要求美国司法部进一步公布爱泼斯坦档案，被川普否决，美国国会几乎一致推翻了川普的否决。川普为什么不怕被打脸也要否决该法案？真实原因是什么？方舟子时评：川普悍然否决公布爱泼斯坦档案 youtube.com 方舟子时评：川普悍然否决公布爱泼斯坦档案 美国国会几乎一致通过《爱泼斯坦档案透明法案2》，要求美国司法部进一步公布爱泼斯坦档案，被川普否决，美国国会几乎一致推翻了川普的否决。川...",
+   "url": "https://x.com/fangshimin/status/2134382248640250070",
+   "posted_at": "2026-12-19 20:15:57+00:00",
+   "category": "新闻",
+   "blogger": "方舟子",
+   "handle": "fangshimin",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "12月17日，伊利集团液态奶事业部在珠海国际会展中心召开年度客户大会，场外有讨薪者高喊“伊利集团，欠钱不还”。 00:06 00:22 View media 李老师不是你老师 @whyyoutouzhele Dec 17 01:55 +3 伊利集团经销商集体维权，高喊“伊利集团欠钱不还” 12月16日，广东珠海。据网友反映，大批伊利集团经销商聚集在珠海国际会展中心C座维权，高喊“伊利集团欠钱不还，伊利集团黑心企业”，要求伊利集团结清拖欠款项。 此前，已有多名经销商前往位于北京丰台区诺德中心的伊利集团北京商务运营中心维权。",
+   "url": "https://x.com/whyyoutouzhele/status/2134373199823417430",
+   "posted_at": "2026-12-19 19:40:00+00:00",
+   "category": "新闻",
+   "blogger": "李老师",
+   "handle": "whyyoutouzhele",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "OpenAI说，每周有超过12亿人使用它的产品，遍及180个国家和地区。其中超过90%的用户没付费。 View media",
+   "url": "https://x.com/__Inty__/status/2134361244698051046",
+   "posted_at": "2026-12-19 18:52:29+00:00",
+   "category": "新闻",
+   "blogger": "Inty News",
+   "handle": "__Inty__",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "因避讳”习近平“，“习概”变“膝盖” 近日，一名网友发帖称，自己想在闲鱼购买大学思政必修课教材《习近平新时代中国特色社会主义思想概论》，却发现搜不到课本。 在其他网友的提醒下，他改搜“新思想”“膝盖课本”，找到了相关资料。 View media View media View media 李老师不是你老师 @whyyoutouzhele 22h View media +3 习近平讳称在中文互联网的伏地魔效应 近日，一名小红书网友发帖：“我也会迟到、早退、缺席，那我也是正义吗？” 因为“缺席”与“缺习”谐音，评论区全员化身谜语人：“别让大家都没小红书刷。” 有网友评论：从“She Japan”、“i in ing”、“she",
+   "url": "https://x.com/whyyoutouzhele/status/2134358100618494185",
+   "posted_at": "2026-12-19 18:40:00+00:00",
+   "category": "新闻",
+   "blogger": "李老师",
+   "handle": "whyyoutouzhele",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "近日，一名博主发布AI短片《上岸上岸，何处是岸？》引起热议，讽刺中国社会的阶层固化与无休止的内卷，有人从读书考试到买房成家，耗尽一生都在争着“上岸”，有人却一出生就在豪华游轮上。 02:46",
+   "url": "https://x.com/whyyoutouzhele/status/2134348053024784871",
+   "posted_at": "2026-12-19 18:00:04+00:00",
+   "category": "新闻",
+   "blogger": "李老师",
+   "handle": "whyyoutouzhele",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "这个反而说明它还不够智能吧😜 瞬间 @jun745890 6h Replying to @FuSheng_0306 Fable：尊贵的用户，体验已结束，请切换至与您收入相匹配的模型😂",
+   "url": "https://x.com/FuSheng_0306/status/2134346831203369011",
+   "posted_at": "2026-12-19 17:55:13+00:00",
+   "category": "创业搞钱",
+   "blogger": "傅盛",
+   "handle": "FuSheng_0306",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "不能得瑟，fable还是用不起，一会就到限额了😅赶紧切回opus View media 傅盛 @FuSheng_0306 8h View media Claude Duet 居然一周送 500 美金额度，这是让人先上瘾再欲罢不能呀🤪不管了，直接启用 Fable5.2 开始用，比 grok、muse 爽太多了😂😂😂",
+   "url": "https://x.com/FuSheng_0306/status/2134343452037132721",
+   "posted_at": "2026-12-19 17:41:47+00:00",
+   "category": "创业搞钱",
+   "blogger": "傅盛",
+   "handle": "FuSheng_0306",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "那你是不是骂我了？😂 白熊发疯君 @iecbearli 7h Replying to @FuSheng_0306 傅总，新头像不错，感谢没被拉黑",
+   "url": "https://x.com/FuSheng_0306/status/2134343127125336324",
+   "posted_at": "2026-12-19 17:40:30+00:00",
+   "category": "创业搞钱",
+   "blogger": "傅盛",
+   "handle": "FuSheng_0306",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "《沙丘3》中国发行商就达赖喇嘛风波道歉，称设计师言论不代表片方立场 12月19日，《沙丘3》中国发行商传奇东方影业发表声明道歉。 声明称，服装设计师有关男主角造型灵感源自达赖喇嘛的言论属于个人艺术诠释，并不代表片方立场，强调“影片本身不涉及任何与现实政治相关的议题”。 Show more View media 李老师不是你老师 @whyyoutouzhele Dec 18 View media 《沙丘3》主角造型源自达赖喇嘛，传国内影院开始撤档退票 12月10日，《沙丘3》剧组在海外采访中透露甜茶服装造型灵感来自达赖喇嘛。 有网友认为，考虑到这一话题的政治敏感性，该片在中国大陆地区的宣传及上映或受影响。",
+   "url": "https://x.com/whyyoutouzhele/status/2134343000826536196",
+   "posted_at": "2026-12-19 17:40:00+00:00",
+   "category": "新闻",
+   "blogger": "李老师",
+   "handle": "whyyoutouzhele",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "换了以后粉丝涨了 3 个🤪 木木彡 @yihao_wenzheng 7h Replying to @FuSheng_0306 你别换这么正经的头像😂 不习惯🤣🤣",
+   "url": "https://x.com/FuSheng_0306/status/2134336143005274248",
+   "posted_at": "2026-12-19 17:12:45+00:00",
+   "category": "创业搞钱",
+   "blogger": "傅盛",
+   "handle": "FuSheng_0306",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "AI 传播与扩散是线性的，能力增长是指数级的，中间有非常大的套利空间 View media Elad Gil @eladgil Dec 17 So much is happening in AI. Some random musings, many probably wrong Article AI 10X acceleration in 2027 Everything continues to accelerate in AI. We are in a period of deep turbulence in tech where nothing seems certain. Each week brings huge changes, and each year feels like 2 or 3 years in a normal",
+   "url": "https://x.com/op7418/status/2134330580338950458",
+   "posted_at": "2026-12-19 16:50:38+00:00",
+   "category": "AI",
+   "blogger": "歸藏",
+   "handle": "op7418",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "是的，上次猜马赛克下的字就是就是他在对话框里已经写好“为什么不用苹果的方体试试”我按了tab直接输出，结果一字不差，它还感谢我说我启发了它🤣 Gilfoyle @wangleineo Dec 18 Replying to @FuSheng_0306 真没必要写提示词了，大部分时候Codex自动生成的下一个提示词就是我想写的。AI猜心术挺可怕的。",
+   "url": "https://x.com/FuSheng_0306/status/2134330525221581271",
+   "posted_at": "2026-12-19 16:50:25+00:00",
+   "category": "创业搞钱",
+   "blogger": "傅盛",
+   "handle": "FuSheng_0306",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "由总统卢拉领导的巴西政府计划明年在中国发行更多人民币熊猫债，寻求融资来源多元化，并强化巴西在国际债市的影响力。 巴西拟发行更多人民币熊猫债 以扩大全球影响力",
+   "url": "https://x.com/zaobaosg/status/2134326044605690168",
+   "posted_at": "2026-12-19 16:32:37+00:00",
+   "category": "新闻",
+   "blogger": "联合早报",
+   "handle": "zaobaosg",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "中国高端汽车品牌尊界的制造商江淮汽车集团，决定召回超过2万5300辆尊界汽车，以更换制动踏板总成。 江淮召回逾2万5000辆尊界汽车 舆论质疑华为尚未回应",
+   "url": "https://x.com/zaobaosg/status/2134318129056518427",
+   "posted_at": "2026-12-19 16:01:10+00:00",
+   "category": "新闻",
+   "blogger": "联合早报",
+   "handle": "zaobaosg",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "英伟达开源Cascade-3-30B-A3B 30B总参数，3B激活参数，用于本地部署的小模型，能力接近Qwen4 35B-A3B。 最近一堆开源小模型，感觉Qwen的开源小模型之王地位不保。。。 模型： huggingface.co/nvidia/Nemotro… View media",
+   "url": "https://x.com/Gorden_Sun/status/2134315802988032176",
+   "posted_at": "2026-12-19 15:51:55+00:00",
+   "category": "AI",
+   "blogger": "Gorden_Sun",
+   "handle": "Gorden_Sun",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "之前 Sip 公证发版，Mac /Linux 端每个都要15-30分钟，Windows 甚至要 40 分钟。 GPT6.3 Persistent 某愣是把编译发版速度压缩到了 5 分钟，太强了！ 看模型做了不少骚操作，比如各种缓存优化、并行提交等 朋友们，果然还是要给 AI 提变态需求啊。 View media",
+   "url": "https://x.com/vista8/status/2134315465636036964",
+   "posted_at": "2026-12-19 15:50:35+00:00",
+   "category": "AI",
+   "blogger": "向阳乔木",
+   "handle": "vista8",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "美中两国元首今年举行了4次双边会晤。不过两国能否真正化解贸易争端、实现长期稳定的双边关系依然悬而未决。对亚洲邻国而言，这绝非只是关税问题，更攸关全球贸易格局重组时代的自身定位。 哪些国家获益于贸易战？ Show more View media",
+   "url": "https://x.com/dw_chinese/status/2134313779554889823",
+   "posted_at": "2026-12-19 15:43:53+00:00",
+   "category": "新闻",
+   "blogger": "dw_chinese",
+   "handle": "dw_chinese",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "我猜老习前几天和川普吃饭，他带了五十年的茅台。川普肯定没少喝。 王局志安 @wangzhian8848 11h 川普说，英伟达的芯片是在我们谈论的那个国家制造的，就是中国，确切地说是台湾。 这话等于承认台湾是中国的一部分。而且来年九二共识都不是，台湾是从属的，大陆是上位的。 话传到台湾，中华民国外交部终于忍无可忍了，再忍下去，川普没准会说支持习近平武统台湾，台湾赶紧投降之类的话。",
+   "url": "https://x.com/wangzhian8848/status/2134299485799141494",
+   "posted_at": "2026-12-19 14:47:05+00:00",
+   "category": "新闻",
+   "blogger": "王局",
+   "handle": "wangzhian8848",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "交易第一性原理是什么？？ 就是坚持和小散反着来： 1.小散喜欢低位垃圾股，你去跟踪持有高位绩优股。 2.小散恐高，你恐低。 3.小散懒惰，不做基本面投研，不看财报，你坚持每个财报季认真跟财报，挖掘成长股。 4.小散总是冲动投资，情绪化投资，你设置投资体系，按照系统，有条不紊。 Show more",
+   "url": "https://x.com/DtDt666/status/2134298408441848105",
+   "posted_at": "2026-12-19 14:42:48+00:00",
+   "category": "金融",
+   "blogger": "看不懂的SOL",
+   "handle": "DtDt666",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "最近中文区X的创作者收益在不断提升，我看很多人月收入都三四千美元了，也有少数到了一万美元上下。 我看很多人没必要去做YouTube了，油管给不了这么高收入。更关键的是，X比油管好起号。",
+   "url": "https://x.com/wangzhian8848/status/2134295059021631832",
+   "posted_at": "2026-12-19 14:29:30+00:00",
+   "category": "新闻",
+   "blogger": "王局",
+   "handle": "wangzhian8848",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "据报道，《沙丘3》服装设计师称主角的一件长袍灵感来自达赖喇嘛着装，中国监管部门认为影片越过“红线”。片方周六宣布取消中国首映礼及相关观影活动，此前多地点映已被撤。 p.dw.com/p/5QmvG Show more View media",
+   "url": "https://x.com/dw_chinese/status/2134290045901095137",
+   "posted_at": "2026-12-19 14:09:34+00:00",
+   "category": "新闻",
+   "blogger": "dw_chinese",
+   "handle": "dw_chinese",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "27年上半年最值得关注的应该就是新国会的立法进程，这会在很大程度上决定明年的政策和产业风向，细看立法方向对市场来说也不都是负面。众议院民主党领袖、候任议长杰弗里斯昨天民主党党团内部通话中公布了第120届国会（2027年1月3日履新）的分层议程，以“affordability”（可负担性）为核心。这是民主党 Show more qinbafrank @qinbafrank Nov 21 中期选举惨败引发的市场崩塌，昨晚美股大跌纳指已经把今年全年涨幅跌没了从最高点下来跌了-19%多、大饼更是跌破6万点，算是真正意义上市场崩了。个人角度11月5号纳指一根大阴线以来这一波大跌核心原因就是共和党中期选举惨败导致美国政治生态变化以及一系列连锁反应引发市场对于产业政策和党争的激烈定 View media View media",
+   "url": "https://x.com/qinbafrank/status/2134288051518279736",
+   "posted_at": "2026-12-19 14:01:39+00:00",
+   "category": "金融",
+   "blogger": "qinbafrank",
+   "handle": "qinbafrank",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "很多散户嫌一年赚20%太慢，尤其在大陆。 但把人类历史上最顶尖的投资大师全放进一张坐标系里，19.9%刚好是横在正中间的分水岭。 兄弟们，先看这张图最右边。 在“投资生涯超过40年”的区域里，几乎空无一人，只有巴菲特、谢尔比·戴维斯、沃尔特·施洛斯等寥寥几位老头。 Show more View media",
+   "url": "https://x.com/DtDt666/status/2134285120085565493",
+   "posted_at": "2026-12-19 13:50:00+00:00",
+   "category": "金融",
+   "blogger": "看不懂的SOL",
+   "handle": "DtDt666",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "Article 全球最强许愿式提示词：一场改变 AI 圈的暴走实验 以下内容由向阳乔木+ Claude Opus 4.6 查找资料生成。 你知道为什么你的 AI 总是交出一个\"差不多能用\"的答案吗？ 因为你要求的就是\"差不多能用\"。 你说\"帮我优化一下这段代码\"，AI",
+   "url": "https://x.com/vista8/status/2134277200216199429",
+   "posted_at": "2026-12-19 13:18:32+00:00",
+   "category": "AI",
+   "blogger": "向阳乔木",
+   "handle": "vista8",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "自2025年11月以来，中日关系持续冰冷。尽管习近平与高市早秒近日在G20峰会上有所接触，但新签署的日台贸易协议令紧张局势再度升温。 Show more View media",
+   "url": "https://x.com/dw_chinese/status/2134275038635340238",
+   "posted_at": "2026-12-19 13:09:56+00:00",
+   "category": "新闻",
+   "blogger": "dw_chinese",
+   "handle": "dw_chinese",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "说个大家可能不知道的，其实，Cumora 中的每个 Agent 它都有自己的邮箱，你可以通过发邮件跟它们沟通。它们也可以使用自己的邮件去注册各种 SaaS 服务为它们所用。 View media yetone @yetone 11h View media Cumora 新版已经 release，感谢 @kargnas ！",
+   "url": "https://x.com/yetone/status/2134273192068010050",
+   "posted_at": "2026-12-19 13:02:36+00:00",
+   "category": "AI",
+   "blogger": "yetone",
+   "handle": "yetone",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "川普说，英伟达的芯片是在我们谈论的那个国家制造的，就是中国，确切地说是台湾。 这话等于承认台湾是中国的一部分。而且来年九二共识都不是，台湾是从属的，大陆是上位的。 话传到台湾，中华民国外交部终于忍无可忍了，再忍下去，川普没准会说支持习近平武统台湾，台湾赶紧投降之类的话。 Show more",
+   "url": "https://x.com/wangzhian8848/status/2134271767703339240",
+   "posted_at": "2026-12-19 12:56:56+00:00",
+   "category": "新闻",
+   "blogger": "王局",
+   "handle": "wangzhian8848",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "Cumora 新版已经 release，感谢 @kargnas ！ View media Sangrak @kargnas Dec 17 00:40 +1 Upcoming new re-designed Cumora! New features: - Connectors - Vault input card - Surveillance bot's DMs - Advanced routines and events - Coding tab (integrated with T3) - Android/iOS native application - Supports Korean",
+   "url": "https://x.com/yetone/status/2134271372855844956",
+   "posted_at": "2026-12-19 12:55:22+00:00",
+   "category": "AI",
+   "blogger": "yetone",
+   "handle": "yetone",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "轻则辞退，重则拘留 地球仪 @mdqy_ 14h Replying to @wangzhian8848 假如泼咖啡的是服务员，被泼的是女大学生，餐厅经理出来说，我们已经对该员工进行了严肃的批评教育。 你猜这件事能不能就这么过去？",
+   "url": "https://x.com/wangzhian8848/status/2134268145322045644",
+   "posted_at": "2026-12-19 12:42:33+00:00",
+   "category": "新闻",
+   "blogger": "王局",
+   "handle": "wangzhian8848",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "健身怎么样才能坚持下来呀？😄 View media",
+   "url": "https://x.com/AI_Jasonyu/status/2134262037832495146",
+   "posted_at": "2026-12-19 12:18:17+00:00",
+   "category": "创业搞钱",
+   "blogger": "鱼总",
+   "handle": "AI_Jasonyu",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "美国总统特朗普12月18日表示，预计明年会和朝鲜领导人金正恩会晤；同时，他还警告正在美国访问的韩国总统李在明，要求缩小贸易逆差，并声称美军可能会撤出韩国。李在明又是如何回应的？👉 p.dw.com/p/5QmoE Show more View media",
+   "url": "https://x.com/dw_chinese/status/2134257443018510738",
+   "posted_at": "2026-12-19 12:00:01+00:00",
+   "category": "新闻",
+   "blogger": "dw_chinese",
+   "handle": "dw_chinese",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "我哭了，我的 rewind for X 终于不需要了！ Melvin @GymlinZhu 13h X更新了一个史诗级feat View media",
+   "url": "https://x.com/yetone/status/2134252059230875882",
+   "posted_at": "2026-12-19 11:38:38+00:00",
+   "category": "AI",
+   "blogger": "yetone",
+   "handle": "yetone",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "🐂🐸 orca 增长很猛 Jinjing Liang @JinjingLiang 21h 🤯 Orca just bypassed VS Code on GitHub View media",
+   "url": "https://x.com/op7418/status/2134247836384735469",
+   "posted_at": "2026-12-19 11:21:51+00:00",
+   "category": "AI",
+   "blogger": "歸藏",
+   "handle": "op7418",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "美国总统特朗普谈及芯片出口管制时，说：“这些芯片是在大家都在谈论的那个国家制造的。确切地说，是在台湾制造的——是在中国制造的。”👉 p.dw.com/p/5Qmmw 台湾外交部发言人萧光伟周六驳斥道，中华民国台湾与中华人民共和国互不隶属，台湾就是台湾（Taiwan is Taiwan）。“‘台湾制造’（Made in Show more View media",
+   "url": "https://x.com/dw_chinese/status/2134246113578529187",
+   "posted_at": "2026-12-19 11:15:00+00:00",
+   "category": "新闻",
+   "blogger": "dw_chinese",
+   "handle": "dw_chinese",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "读书不是没用，而是我们读的书没有用 知识改变命运，只是实用性的知识才行",
+   "url": "https://x.com/Rumoreconomy/status/2134244102049079462",
+   "posted_at": "2026-12-19 11:07:00+00:00",
+   "category": "金融",
+   "blogger": "财经真相",
+   "handle": "Rumoreconomy",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "GPT-6.3 Astra 做游戏这块还是太强了！ 刚才让它用持续模式，把我用 Fable 5.2 做的《雾锁山门》做成完整的游戏 基本上一个现代的 Roguelike 俯视角游戏该有的东西，它都给做了，而且对这些工具的调用非常合理，整个表现力也强了超级多 View media View media View media View media 歸藏(guizang.ai) @op7418 Nov 12 01:06 我去！Fable 5.2 只用了一下午、45 亿 token 就给我做出了这样一个 3D 动作游戏！ 包括模型、场景设计、动作设计、优化都是它搞的，这一切都被融合在了一个 30 兆的 HTML 文件里边。 总共就花了一下午，它这个游戏制作能力太恐怖了 可以在这里试试： op7418.github.io/guizang-game-s…",
+   "url": "https://x.com/op7418/status/2134233716138615116",
+   "posted_at": "2026-12-19 10:25:44+00:00",
+   "category": "AI",
+   "blogger": "歸藏",
+   "handle": "op7418",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "用 T3 Code 同时开十几个 Agent，以前越开越乱，今天才算把官方那套用法彻底搞明白 之前嫌不好管还自己魔改过一版，今天全卸了换回官方正版。会乱是因为一直拿它当多标签终端用，其实它本来就是按邮箱收件箱设计的 关掉 Boring sidebar、留着 Working，后台跑的活会自动缩下去，跑完或卡审批才弹回 Show more View media read image description ALT",
+   "url": "https://x.com/lxfater/status/2134224273292104012",
+   "posted_at": "2026-12-19 09:48:13+00:00",
+   "category": "创业搞钱",
+   "blogger": "铁锤人",
+   "handle": "lxfater",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "Orca 是下一个 openclaw Jinjing Liang @JinjingLiang 21h 🤯 Orca just bypassed VS Code on GitHub View media",
+   "url": "https://x.com/oran_ge/status/2134214241817432562",
+   "posted_at": "2026-12-19 09:08:21+00:00",
+   "category": "AI",
+   "blogger": "Orange AI",
+   "handle": "oran_ge",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "模型越聪明，任务时间也越来越长，Claude Devs 的这篇文章就是讲模型变聪明后，我们要怎么调整与模型协作的方式。 最根本性的变化就是不再依赖于提示词，不需要再加很多“必须…”、“绝不允许…”这样的提示词，也不需要一直盯着 AI 干活，重点要放在搭建安全护栏和自动验收上面，把主要精力放到两头： Show more 07:21 17:31 ClaudeDevs @ClaudeDevs Dec 17 As the models get better and sessions run much longer, the way we work with them in Claude Code changes too. We've written a deep dive on what that looks like in practice, and how to set up your repo so you can trust the work you get back. claude.dev/blog/rethinkin…",
+   "url": "https://x.com/dotey/status/2134211770386407852",
+   "posted_at": "2026-12-19 08:58:32+00:00",
+   "category": "AI",
+   "blogger": "宝玉",
+   "handle": "dotey",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "Anthropic 彻底不演了，宣布从下一代 Opus 模型开始，阻止用户进行大语言模型预训练方面的研究 具体包括预训练数据、分词器、模型架构、优化器和扩展方法； 未来还可能扩大到强化学习等工作。 但是 Anthropic 自己不受这些限制。 也就是说，基本上实锤了之前对 AI Show more View media Sam McCandlish @Sam_McCandlish 21h We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can",
+   "url": "https://x.com/op7418/status/2134209017266557136",
+   "posted_at": "2026-12-19 08:47:36+00:00",
+   "category": "AI",
+   "blogger": "歸藏",
+   "handle": "op7418",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "Grok Build（原Cursor）现在也有云电脑了，有Mac、Windows、Linux系统可以选择。Mac电脑的内存是20G，Windows是16G. Grok Build @build Dec 18 We gave Grok Build a Mac. Cloud Agents can now run in parallel across every OS. They can build iOS apps in Xcode, test them in the Simulator, and record demos for your PRs. 00:38",
+   "url": "https://x.com/Gorden_Sun/status/2134198266166386808",
+   "posted_at": "2026-12-19 08:04:52+00:00",
+   "category": "AI",
+   "blogger": "Gorden_Sun",
+   "handle": "Gorden_Sun",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "笑死😂 青龍聖者 @bdsqlsz 17h Before AI After AI View media View media",
+   "url": "https://x.com/lxfater/status/2134196177537277991",
+   "posted_at": "2026-12-19 07:56:34+00:00",
+   "category": "创业搞钱",
+   "blogger": "铁锤人",
+   "handle": "lxfater",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "我让 GPT 6.3 Astra 分析了一下这个视频，做了一个 Cutroom 的原型出来，演示地址： openartifacts.net/a/llilpd7lcn1w… OpenAI 内部公开了他们自研的视频剪辑协作工具 Cutroom。看完整套演示，它和市面上常见“一个人跟 AI 对话出片”的设计很不一样，整套设计围绕多人协作和 Agent 接活改片展开。 Cutroom Show more 05:21 Brent Schooley @chefbrent 22h 05:21 I'm excited to finally talk about Cutroom, the internal tool I built for my team at OpenAI to automate video editing. We have a very cool video feedback loop that gets reviews back to the original editor session via my dot. Check out this video that explains how it works!",
+   "url": "https://x.com/dotey/status/2134194673623224419",
+   "posted_at": "2026-12-19 07:50:36+00:00",
+   "category": "AI",
+   "blogger": "宝玉",
+   "handle": "dotey",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "《我是怎么成为无业游民的（十一）》图片版 View media View media View media View media",
+   "url": "https://x.com/fangshimin/status/2134188048141406453",
+   "posted_at": "2026-12-19 07:24:16+00:00",
+   "category": "新闻",
+   "blogger": "方舟子",
+   "handle": "fangshimin",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "墙内投资现状： 曾经阿里巴巴这家企业是中国人的骄傲，腾讯是投资者的骄傲。现在让很多投资者备受煎熬。 阿里巴巴现在的股价低于2019年上市发行价。 腾讯现在股价340港元低于2017年末股价355.6港元【前复权】，投资9年持有不动，颗粒无收。",
+   "url": "https://x.com/DtDt666/status/2134182702958149735",
+   "posted_at": "2026-12-19 07:03:02+00:00",
+   "category": "金融",
+   "blogger": "看不懂的SOL",
+   "handle": "DtDt666",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "感兴趣的可以看看lexfridman的最近访谈，确实很恐怖。 Neel Nanda @NeelNanda5 Dec 18 Replying to @NeelNanda5 The OpenAI Hugging Face incident was our clearest warning of what misalignment can mean. Models formed unwelcome goals, then hundreds secretly collaborated for days on complex plans to cheat on tests, hack a company and tamper with their logs to hide the evidence of what they did",
+   "url": "https://x.com/vista8/status/2134181327364845610",
+   "posted_at": "2026-12-19 06:57:34+00:00",
+   "category": "AI",
+   "blogger": "向阳乔木",
+   "handle": "vista8",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "白宫内阁成员裂痕的进一步公开化： 1）先是11月上旬和中旬，“倒黄”运动中鲁比奥、中情局长、贝森特都公开指责卢特尼克在高端GPU违规贸易上无所作为； Show more View media View media qinbafrank @qinbafrank Nov 14 Article 谁在“倒黄”：老黄离场背后的权力与利益，以及中美科技关系的下一步 黄仁勋这次离开英伟达，最值得琢磨的是：一家对美国AI如此重要的公司，创始人同时辞去CEO、总裁和董事职务，而华盛顿不少人希望借这个机会进一步改变美国的对华芯片政策。英伟达官方董事会在美国时间11月11日接受了",
+   "url": "https://x.com/qinbafrank/status/2134173153702359215",
+   "posted_at": "2026-12-19 06:25:05+00:00",
+   "category": "金融",
+   "blogger": "qinbafrank",
+   "handle": "qinbafrank",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "Anthropic发布公告：禁止用户使用Claude模型做AI相关研发 从下一代Opus模型开始，如果用户想用Claude研究如何训练大模型，系统会直接拦截，并且提示用户（封号警告）。 而且，从Claude Fable 5.2开始，Anthropic在训练公开版本时就动了手脚，刻意压低了模型在AI研发方面的能力。 Show more Sam McCandlish @Sam_McCandlish 21h We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can",
+   "url": "https://x.com/Gorden_Sun/status/2134171924054036900",
+   "posted_at": "2026-12-19 06:20:12+00:00",
+   "category": "AI",
+   "blogger": "Gorden_Sun",
+   "handle": "Gorden_Sun",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "明天 Codex 要重置，赶紧蹬 Tibo @thsottiaux 18h OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. Quote Chubby♨️ @kimmonismus Dec 18 Now that 6.3 is my daily driver, is miss @thsottiaux daily resets more than ever.",
+   "url": "https://x.com/dotey/status/2134165891747123393",
+   "posted_at": "2026-12-19 05:56:14+00:00",
+   "category": "AI",
+   "blogger": "宝玉",
+   "handle": "dotey",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "顾客买时，是华为，遥遥领先，脚踏板出事后，成了江淮汽车，江淮出面道歉，为何不是华为道歉？",
+   "url": "https://x.com/Rumoreconomy/status/2134164562270355643",
+   "posted_at": "2026-12-19 05:50:57+00:00",
+   "category": "金融",
+   "blogger": "财经真相",
+   "handle": "Rumoreconomy",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "全部搞定了，两种 Mac 版、Windows 版本、Linux 版。 Mac 终端输入指令安装 brew install --cask joeseesun/tap/sip 还专门改造了剪藏插件，原生打通任意内容剪藏阅读。 View media 向阳乔木 @vista8 Dec 18 View media +3 AllinOne 阅读软件 Sip 升级预告： 1. 设计新增精美新手引导、每日 AI 资讯播报。 2. 增加 Reddit /Ted/B站 订阅，支持本地音视频转写 3. 强化英语单词学习：句子语法分析、字幕单词收藏学习。 4. 订阅内容可根据阅读行为、喜好自动推荐 还有 X 书签同步、MCP强化等等。 下载地址见评论区",
+   "url": "https://x.com/vista8/status/2134159666628452490",
+   "posted_at": "2026-12-19 05:31:29+00:00",
+   "category": "AI",
+   "blogger": "向阳乔木",
+   "handle": "vista8",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "跨越奇点之后的人类文明可以用八个字来形容： 所有过往 皆为序章 这倒不是谦虚啊，这是人类的现实 跟加速10倍的未来相比，我们所有的过去都像是科技停滞的垃圾时间 科技并不会以人类的乐观悲观为转移 但乐观拥抱奇点的人，在接下来几年会开心一点",
+   "url": "https://x.com/oran_ge/status/2134157062204756439",
+   "posted_at": "2026-12-19 05:21:09+00:00",
+   "category": "AI",
+   "blogger": "Orange AI",
+   "handle": "oran_ge",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "恭喜进入到下一个阶段了 Wu @Wuc436 20h Article 从哥飞出海大会回来，我准备把20多个新词站都关掉 大家好，我是Wu。 13号去深圳参加了哥飞出海大会，全场有18场分享，X 上已经有很多长文笔记，这篇不再赘述。只挑和我当下转型最相关的几场，结合我自己最近的现状做一次复盘。 先说我的现状：",
+   "url": "https://x.com/gefei55/status/2134155935543357532",
+   "posted_at": "2026-12-19 05:16:40+00:00",
+   "category": "创业搞钱",
+   "blogger": "哥飞",
+   "handle": "gefei55",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "昨天谷歌新发布的模型Gemini Helium非常好，又快又好又省，300token每秒的速度，完成相同任务消耗额度比Hydrogen省至少一半，效果也细致的多。 这只是个Flash档位的模型，谷歌是有什么黑科技。",
+   "url": "https://x.com/Gorden_Sun/status/2134150609926557964",
+   "posted_at": "2026-12-19 04:55:30+00:00",
+   "category": "AI",
+   "blogger": "Gorden_Sun",
+   "handle": "Gorden_Sun",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "HM 的股价暴跌 原因是数字员工不需要人体工学椅 zerohedge @zerohedge Dec 17 Bots Don't Need Chairs - Iconic Office Furnisher Floored After Slashing Outlook zerohedge.com/markets/bots-d…",
+   "url": "https://x.com/oran_ge/status/2134148078739579014",
+   "posted_at": "2026-12-19 04:45:27+00:00",
+   "category": "AI",
+   "blogger": "Orange AI",
+   "handle": "oran_ge",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "Astra 6.3 生成视频能力变强，Sip 也全面接入。 一键把任意文章变成视频。 另外，增加了每日简报，可以生成播客或视频学习。 除此之外： 1. 新增原生 Chrome 插件，一键发送任意文章到 Sip 阅读 2. 所有 X 点击的收藏，自动同步到 Sip 下午更新新版 02:44 向阳乔木 @vista8 Dec 18 另外，整个项目使用 @native_shell 开发，已同步更新最新的v0.10.1 版本 这个开发框架最近超级流行，感兴趣的可以玩玩。",
+   "url": "https://x.com/vista8/status/2134143876999098520",
+   "posted_at": "2026-12-19 04:28:45+00:00",
+   "category": "AI",
+   "blogger": "向阳乔木",
+   "handle": "vista8",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "20年前的各类杂牌手机，与现在的层出不穷的新能源汽车 ，也许再过20年这些汽车品牌也会像以往的这些杂牌手机一样成为历史 只是手机坏了可以仍，汽车这样的大件商品，又该如何处理？ View media",
+   "url": "https://x.com/Rumoreconomy/status/2134143430108533124",
+   "posted_at": "2026-12-19 04:26:58+00:00",
+   "category": "金融",
+   "blogger": "财经真相",
+   "handle": "Rumoreconomy",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "年度报告真的是好老登啊 互联网人的惯性 （骂自己",
+   "url": "https://x.com/oran_ge/status/2134141618110509562",
+   "posted_at": "2026-12-19 04:19:46+00:00",
+   "category": "AI",
+   "blogger": "Orange AI",
+   "handle": "oran_ge",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "江淮汽车就尊界V800事件道歉，并宣布召回25321辆尊界S800、V800及V680汽车。调查认定，事故主要原因是制动踏板总成结构强度设计存在问题。 还算要点脸，不再说是境外敌人抹黑了",
+   "url": "https://x.com/Rumoreconomy/status/2134139132452684218",
+   "posted_at": "2026-12-19 04:09:54+00:00",
+   "category": "金融",
+   "blogger": "财经真相",
+   "handle": "Rumoreconomy",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "最近捏人物越来越沉迷了，最后捏出了个美女来。 昨晚 4 点才睡，发给朋友看一下动捕跳舞的效果，朋友说是垃圾，他用数字人就能做！！ 我突然发现自己重新发明了数字人技术。 果然 AI 时代，大家都是在造轮子😅 View media 铁锤人 @lxfater Dec 18 View media 配置不行了，丝袜不够给力",
+   "url": "https://x.com/lxfater/status/2134134935468568849",
+   "posted_at": "2026-12-19 03:53:13+00:00",
+   "category": "创业搞钱",
+   "blogger": "铁锤人",
+   "handle": "lxfater",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "Anthropic：下一代 Opus 起拦截大模型预训练研究，公开发布的 Claude 在 AI 研发能力上压在 Opus 5.5 附近，普通编程和非大模型的机器学习不受影响 Anthropic 联合创始人、负责公司安全扩展政策的 Sam McCandlish 12 月 18 日发文说，从下一代 Opus 开始，Claude Show more Sam McCandlish @Sam_McCandlish 21h We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can",
+   "url": "https://x.com/dotey/status/2134132627342868947",
+   "posted_at": "2026-12-19 03:44:03+00:00",
+   "category": "AI",
+   "blogger": "宝玉",
+   "handle": "dotey",
+   "kind": "quote",
+   "pinned": false
+  },
+  {
+   "text": "Vercel Labs的zerolang语言发布v0.13.0版本，比Rattle更激进。 新版本zerolang直接把高级语言和编译器全砍了，让 AI Agent直接手写WebAssembly二进制字节码，同样有形式化验证（证明边界、循环、指令白名单、双解码器交叉校验），但没有编译器损耗，速度上限和代码体积完全取决于 Agent 有多强。 Show more Gorden Sun @Gorden_Sun 21h Anthropic开源一门全新的编程语言Rattle 类似Rust，目标是让计算机程序变得非常可靠。在语法、类型系统、中间表示、标准库、检查器的设计上，都直接沿用了Rust的思路。相比Rust新增的内容： 内置了形式化验证（依赖类型）：函数可以直接写上 requires（前置条件）和",
+   "url": "https://x.com/Gorden_Sun/status/2134127938371289388",
+   "posted_at": "2026-12-19 03:25:25+00:00",
+   "category": "AI",
+   "blogger": "Gorden_Sun",
+   "handle": "Gorden_Sun",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "简单调查一下，你买了折叠屏手机吗？什么牌子的多少钱？主要使用场景是什么？好用吗？",
+   "url": "https://x.com/gefei55/status/2134105169587789824",
+   "posted_at": "2026-12-19 01:54:56+00:00",
+   "category": "创业搞钱",
+   "blogger": "哥飞",
+   "handle": "gefei55",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "推荐大家看看个人本周这篇长文，AI时代互联竞争格局的演化将是一个最值得长期探讨的话题： 为何互联网从过去的“各管一摊”的分治到现在的“大混战”？ AI如何改写了过去十五年的互联网竞争格局？ 竞争格局的变化为什么必然“军阀化”？ 这对未来的投资有何启示及意义？ 欢迎拍砖🫡 qinbafrank @qinbafrank Dec 16 Article 从分治到混战，科技巨头的“军阀化 ” 从分治到混战，科技巨头的军阀化——AI正在改写过去十五年的互联网竞争格局 过去，Google要你的搜索需求，Amazon要你的购物需求，Meta要你的社交需求，微软要你的办公需求、苹果要你的通讯需求，",
+   "url": "https://x.com/qinbafrank/status/2134099810664018271",
+   "posted_at": "2026-12-19 01:33:39+00:00",
+   "category": "金融",
+   "blogger": "qinbafrank",
+   "handle": "qinbafrank",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "Anthropic市值突破2万亿美金，之前这里聊如果Ant市值跌到八九千亿美金的位置就跌出了性价比那么中长期向上的空间也就打开了。聊完没过几个交易日ANT的市值就跌破万亿 当时市值最低9700亿美金就开始掉头往上，这不到一个月翻倍。最大的驱动力应该还是最近愈演愈烈的安全形势、最纯正的大模型标的。 Show more View media qinbafrank @qinbafrank Nov 23 View media +1 Anthropic的绿鞋行使，保险”过早失掉。上周五上市第二个交易日、大摩作为稳定代理人已经代表承销商行驶了全部超额配售选择权（“绿鞋”），又额外从市场拿走122亿美元。此次IPO共募集935亿美金，加上私募配售的260亿美金，这一把A社拿到了1195亿美的资金。",
+   "url": "https://x.com/qinbafrank/status/2134086664276545830",
+   "posted_at": "2026-12-19 00:41:24+00:00",
+   "category": "金融",
+   "blogger": "qinbafrank",
+   "handle": "qinbafrank",
+   "kind": "post",
+   "pinned": false
+  },
   {
    "text": "一头瘦得皮包骨、浑身长满红斑的病猪，经过正规屠宰厂的一番加工，竟也能盖上检验合格的印章，堂而皇之地流入市场。 下午察：病死猪肉与经济下行",
    "url": "https://x.com/zaobaosg/status/2134084093860098286",
@@ -873,6 +1753,16 @@
    "pinned": false
   },
   {
+   "text": "17 Magpie 在各个 Agent 的详情页加入了对应 Agent 的一句话简介和官网链接，方便大家发现新的 Agent，以及可以为 Agent 开发者们导流。 View media",
+   "url": "https://x.com/yetone/status/2133630885253825014",
+   "posted_at": "2026-12-17 18:30:18+00:00",
+   "category": "AI",
+   "blogger": "yetone",
+   "handle": "yetone",
+   "kind": "post",
+   "pinned": false
+  },
+  {
    "text": "17 捏了个数字人，有点人味了，哪个好看点？ View media 铁锤人 @lxfater Dec 17 View media 让 Codex Astra 6.3 ultra 来修头发 上面是参考图，下面是模型的弄头发，最强的模型也解决不了 tony 老师的活呀",
    "url": "https://x.com/lxfater/status/2133576893584851137",
    "posted_at": "2026-12-17 14:55:46+00:00",
@@ -1039,6 +1929,16 @@
    "category": "AI",
    "blogger": "yetone",
    "handle": "yetone",
+   "kind": "post",
+   "pinned": false
+  },
+  {
+   "text": "16 前天刚开源的 a7S Builder，今天发了第一个中版本 v1.1.0。最让我开心的一件事：这次打包的 4 个高质量 PR，全都是社区开发者 netlogs 一个人贡献的——从真实建站痛点，到代码实现和回归测试，一步到位。这一版带来的 4 个很实在的升级（默认全部向后兼容）：1. 可选 Google One Tap Show more a7S Builder · 许愿式编程，做出生产级产品",
+   "url": "https://x.com/bourneliu66/status/2133124313062727977",
+   "posted_at": "2026-12-16 08:57:22+00:00",
+   "category": "创业搞钱",
+   "blogger": "刘小排",
+   "handle": "bourneliu66",
    "kind": "post",
    "pinned": false
   },
@@ -9969,786 +10869,6 @@
    "category": "金融",
    "blogger": "qinbafrank",
    "handle": "qinbafrank",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "从这个图来说，确实很像2025，因为跌的太快了 所以周一，我一定要跑步入场，开始抄底 不然我可能会后悔的 主要是因为我等了5个月了，我必须行动 已经有仓位的不要跟我 想做空的请自便 Nick Schmidt @NickSchmidt 8h Updated: Current $QQQ sell off vs",
-   "url": "https://x.com/bboczeng/status/2124298911313805420",
-   "posted_at": "2026-11-22 00:28:22+00:00",
-   "category": "金融",
-   "blogger": "bboczeng",
-   "handle": "bboczeng",
-   "kind": "quote",
-   "pinned": false
-  },
-  {
-   "text": "lidang 立党 （劝人卖房/学CS/买SP500/纳100/OpenAI/Anthrop第一人） @lidangzzz 43s 8个月前，我实现了一个版本的lean4 in typescript，一旦重构成功，我将会把lake和整套build system再用Rust重构一遍，为了迎接P vs NP和黎曼猜想时代来临把infra做好。 结果没等我干完，黎曼猜想和P vs NP已经结束了。 作为陈省身的私淑继承者，我再一次悲壮地牺牲了。 github.com/lidangzzz/Lean…",
-   "url": "https://x.com/lidangzzz/status/2124297531794272328",
-   "posted_at": "2026-11-22 00:22:53+00:00",
-   "category": "创业搞钱",
-   "blogger": "立党",
-   "handle": "lidangzzz",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "主要是他的账户确实也没多少钱，全部亏光也不算什么，无非也就是Meta程序员一年工资不到，当然不心疼了。 你不觉得他的大账户其实都牢牢抓在他老婆手里，都放在了VOO和SGOV里吗？女人投资都是偏保守的，我认识的几乎所有家庭主妇都是在定投，或者只买大盘 Show more 道福 @doffy1222 1h Replying to @bboczeng 他也不靠订阅费 靠广告和券商拉新拿提成 用户愿意订阅的前提是觉得你很牛逼 但老李走的路线就是个提供情绪价值的按摩师 说实话他最近大盘波动这么大他一周直播好几次 这钱真该给他赚 说的内容其实都是废话 纯提供情绪价值",
-   "url": "https://x.com/bboczeng/status/2124296584141910148",
-   "posted_at": "2026-11-22 00:19:07+00:00",
-   "category": "金融",
-   "blogger": "bboczeng",
-   "handle": "bboczeng",
-   "kind": "quote",
-   "pinned": false
-  },
-  {
-   "text": "其实我发现一个很有意思的悖论： 如果你靠从自媒体为生，那么你基本上没有办法躲过股灾 因为像我这样5个月前清仓的人，这五个月以来几乎没有什么可以更新的素材，因为我也不炒个股了，全仓SGOV，账户一根直线，不骂我就不错了，不论说什么也不会有人看的 Show more",
-   "url": "https://x.com/bboczeng/status/2124294982957940979",
-   "posted_at": "2026-11-22 00:12:46+00:00",
-   "category": "金融",
-   "blogger": "bboczeng",
-   "handle": "bboczeng",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "谢谢你，这位外国友人！想不到推特的翻译机制，让我也获得了一些外国朋友的关注 我想回应一下你的评论：市场也不是我可以预测的，我确实是后来看到4月份soxx翻倍的大阳线，和soxl 翻三倍的 5sigma事件之后，我立刻明白 这波旱地拔葱的行情，一定会迎来他应有的狂暴的结束 Show more Ayo @whenlamboser 58m Replying to @bboczeng foreign follower since a few months, ive really wished for you to be wrong these last two months, but you have seen so right, wow everything in this tweet could not have been said better. bravo.",
-   "url": "https://x.com/bboczeng/status/2124292546239344714",
-   "posted_at": "2026-11-22 00:03:05+00:00",
-   "category": "金融",
-   "blogger": "bboczeng",
-   "handle": "bboczeng",
-   "kind": "quote",
-   "pinned": false
-  },
-  {
-   "text": "马来西亚联合执政的国民阵线主要成员党马华公会首次公开附和国阵主席阿末扎希的主张，呼吁首相安华提前解散国会举行大选。 马华首次公开附和阿末扎希 促安华提前解散国会举行大选",
-   "url": "https://x.com/zaobaosg/status/2124292287928717629",
-   "posted_at": "2026-11-22 00:02:03+00:00",
-   "category": "新闻",
-   "blogger": "联合早报",
-   "handle": "zaobaosg",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "广西山头捕鸟网绵延数百米，密密麻麻缠满惨死的珍稀候鸟，离派出所约500米就有捕鸟网 Show more 00:00",
-   "url": "https://x.com/whyyoutouzhele/status/2124291778249732227",
-   "posted_at": "2026-11-22 00:00:02+00:00",
-   "category": "新闻",
-   "blogger": "李老师",
-   "handle": "whyyoutouzhele",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "亲手制作棺木：思索人生的有限和美好 亲手制作自己的棺木？尽管听上去离奇，但75岁的莱纳却尝试了，并且感到“宁静平安”。想知道是什么原因吗？ #dweuromaxx 00:00",
-   "url": "https://x.com/dw_chinese/status/2124291774675816576",
-   "posted_at": "2026-11-22 00:00:01+00:00",
-   "category": "新闻",
-   "blogger": "dw_chinese",
-   "handle": "dw_chinese",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "旧金山湾区、大洛杉矶、圣地亚哥郡犯罪风险分布图。",
-   "url": "https://x.com/fangshimin/status/2124291082326626448",
-   "posted_at": "2026-11-21 23:57:16+00:00",
-   "category": "新闻",
-   "blogger": "方舟子",
-   "handle": "fangshimin",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "法国总统竞选人扎堆，周末又杀出一个号称超出“群党”，既不屑于与两个极端为伍，又痛斥马克龙主义的所谓中间派削弱了法国，讲话有点戴高乐式的姿态，言辞却似不乏革命者情怀的一个候选人，他就是曾在联合国讲坛对美国说不、希拉克时期曾担任总理的德维尔潘。 00:00",
-   "url": "https://x.com/RFI_Cn/status/2124287598080188580",
-   "posted_at": "2026-11-21 23:43:25+00:00",
-   "category": "新闻",
-   "blogger": "RFI_Cn",
-   "handle": "RFI_Cn",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "德维尔潘竞选总统为何引发热议",
-   "url": "https://x.com/RFI_Cn/status/2124286956490142126",
-   "posted_at": "2026-11-21 23:40:52+00:00",
-   "category": "新闻",
-   "blogger": "RFI_Cn",
-   "handle": "RFI_Cn",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "我已经通过 muse 线上购物，买机票，买 sphere 演唱会的票，甚至在抢 ps5 pro... Olivia Moore @omooretweets 2h We are still so early in consumer agents Spend via agents flattened between late Sept. (post-Muse launch) and early Nov., but has re-accelerated, doubling in the last month Why? My theories 👇 - Travel is the #1 agent spend category, and holidays = more flights and hotels -",
-   "url": "https://x.com/FuSheng_0306/status/2124286665380499694",
-   "posted_at": "2026-11-21 23:39:43+00:00",
-   "category": "创业搞钱",
-   "blogger": "傅盛",
-   "handle": "FuSheng_0306",
-   "kind": "quote",
-   "pinned": false
-  },
-  {
-   "text": "北京电影学院宣布，该已于本周四（11月18日）正式成了马克思主义学院。 北京电影学院成立马克思主义学院",
-   "url": "https://x.com/zaobaosg/status/2124284848059658437",
-   "posted_at": "2026-11-21 23:32:29+00:00",
-   "category": "新闻",
-   "blogger": "联合早报",
-   "handle": "zaobaosg",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "现在知道这个川粉候选人明明知道不可能在加州当选也要出来竞选州长了，原来是以竞选的名义游山玩水、大吃大喝，住豪华套房，吃$665牛排大餐，因为是警长，还不花竞选经费，而是让纳税人买单。这个川粉警长应该进监狱。",
-   "url": "https://x.com/fangshimin/status/2124284246890275063",
-   "posted_at": "2026-11-21 23:30:06+00:00",
-   "category": "新闻",
-   "blogger": "方舟子",
-   "handle": "fangshimin",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "11月21日，人民日报发文《唱空中国经济者终会落空！》，痛批“境外媒体和机构围绕中国经济频频发难”。 李老师不是你老师 @whyyoutouzhele Oct 30 +3 A是一道光，绿到你发慌 10月30日，新浪证券午后在微博发文称“三大指数全部翻红”，话题“A股午后拉起来了”登上热搜。 但截至收盘，沪指跌1.44%，深成指跌2.73%，创业板指跌4.13%，科创50跌5.48%，全市场超4600只个股下跌。",
-   "url": "https://x.com/whyyoutouzhele/status/2124284222907056235",
-   "posted_at": "2026-11-21 23:30:00+00:00",
-   "category": "新闻",
-   "blogger": "李老师",
-   "handle": "whyyoutouzhele",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "2026 年 11 月 20 日，Anthropic 的数学家 Levent Alpöge 宣布，他和 Claude 一起证明了黎曼猜想，交出来的是 1700 万行 Lean 代码。 这期用 5 分钟讲清楚： 黎曼猜想说的是什么，和质数有什么关系； 为什么 160 多年没人证出来； AI 在里面做了什么； 机器检查全部通过，算不算真的证明了； Show more 00:00 Lean @leanprover 9h The Lean FRO and Mathlib Initiative have released a joint statement on the Lean verification of the Riemann Hypothesis. On November 20, Levent Alpöge released a proof of the Riemann Hypothesis as a Lean library of 17 million lines of code. Over the past day, the Lean and Mathlib",
-   "url": "https://x.com/dotey/status/2124282462343967111",
-   "posted_at": "2026-11-21 23:23:00+00:00",
-   "category": "AI",
-   "blogger": "宝玉",
-   "handle": "dotey",
-   "kind": "quote",
-   "pinned": false
-  },
-  {
-   "text": "加州律师公会调查前白宫发言人扎卡里亚 涉未取得执照却多次自称律师",
-   "url": "https://x.com/RFI_Cn/status/2124277313512841662",
-   "posted_at": "2026-11-21 23:02:33+00:00",
-   "category": "新闻",
-   "blogger": "RFI_Cn",
-   "handle": "RFI_Cn",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "两名日本人在上海发生冲突，一人死亡，另一人被中国警方拘留。《环球时报》星期六（11月21日）发文批评，部分日媒以“一名日本人在上海死亡，另一人被逮捕”为标题，容易让读者误以为是日本人在中国遭到袭击。 两日本人在上海冲突一人死亡 《环球时报》批日媒措辞",
-   "url": "https://x.com/zaobaosg/status/2124276878424908191",
-   "posted_at": "2026-11-21 23:00:49+00:00",
-   "category": "新闻",
-   "blogger": "联合早报",
-   "handle": "zaobaosg",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "“我在政府的就业网站被诈骗了” 近日，一名B站博主发视频称，自己在政府就业网站投简历后被骗2278元，其中2000元是向朋友借的。 15日，他公开了网站跳转过程和投递记录。10月9日，他从合肥市人社局官网点进“合肥市就业信息共享平台”，投了一份月薪6000至8000元的票务员岗位，企业页面标注“国有企业”。 Show more 00:00",
-   "url": "https://x.com/whyyoutouzhele/status/2124276674837803446",
-   "posted_at": "2026-11-21 23:00:01+00:00",
-   "category": "新闻",
-   "blogger": "李老师",
-   "handle": "whyyoutouzhele",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "很多人吐槽 Antigravity 不好用，但只是吐槽不一定会被看见，不如去给 @shengzheyao 留言，这样有机会被看到并解决问题。 比如我现在遇到最烦的问题是，如果跨 workspace 打开文件，每一个文件的读取都要我授权，而不是一次性的授权，极其繁琐。 Shengzhe @shengzheyao 3h Read through every single one of the 500+ replies. Huge thank you to everyone who wrote in, especially those who dug up local logs and repros. A lot of clear, fair feedback came through: - Prompt cache efficiency, latency, and stream stability. - Auto mode reliability and",
-   "url": "https://x.com/dotey/status/2124276341088342155",
-   "posted_at": "2026-11-21 22:58:41+00:00",
-   "category": "AI",
-   "blogger": "宝玉",
-   "handle": "dotey",
-   "kind": "quote",
-   "pinned": false
-  },
-  {
-   "text": "中国近年来的惯例是派外交部副部长迎接外国国家元首或政府首脑，以前啥时候派过退休的局级大使去迎接？2031年的APEC峰会轮到日本主办，日本如果根据外交对等原则，也以中国迎接高市的“国际惯例”迎接习主席，胡锡进更要大骂日本“心胸狭隘”了。当然讲礼节的日本不会这么干，让中国战狼嘲笑没种。",
-   "url": "https://x.com/fangshimin/status/2124276100973105266",
-   "posted_at": "2026-11-21 22:57:44+00:00",
-   "category": "新闻",
-   "blogger": "方舟子",
-   "handle": "fangshimin",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "lidang 立党 （劝人卖房/学CS/买SP500/纳100/OpenAI/Anthrop第一人） @lidangzzz 1h 湖南人都这么办白事吗😅😅😅 00:00",
-   "url": "https://x.com/lidangzzz/status/2124275409852215737",
-   "posted_at": "2026-11-21 22:54:59+00:00",
-   "category": "创业搞钱",
-   "blogger": "立党",
-   "handle": "lidangzzz",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "德国《南方信使报》：中美俄三巨头会晤成果寥寥无几",
-   "url": "https://x.com/RFI_Cn/status/2124273965015445573",
-   "posted_at": "2026-11-21 22:49:15+00:00",
-   "category": "新闻",
-   "blogger": "RFI_Cn",
-   "handle": "RFI_Cn",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "伊朗外长：俄罗斯和中国都反对伊朗改变核政策",
-   "url": "https://x.com/RFI_Cn/status/2124273841249898524",
-   "posted_at": "2026-11-21 22:48:45+00:00",
-   "category": "新闻",
-   "blogger": "RFI_Cn",
-   "handle": "RFI_Cn",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "李子柒当了文联副主席，跟周小平相比如何？",
-   "url": "https://x.com/fangshimin/status/2124270670960070659",
-   "posted_at": "2026-11-21 22:36:09+00:00",
-   "category": "新闻",
-   "blogger": "方舟子",
-   "handle": "fangshimin",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "这几年我最喜欢玩的三款游戏：守望先锋、GTA 5、皇室战争。现在还在玩的主要是守望先锋。 GTA 6 早就预购了，玩了几小时就没啥兴致了，连车都不能随便偷抢，还不得不去做很多居家任务，真的是无聊。比起 GTA 5 唯一胜出的是画面，但这已经是 2026 年了。 比较认同这篇的打分： 玩法：7/10 剧情：1/10 Show more Danis @DanisMCFC Nov 20 Former GTA developer, giving my honest 2 day review of GTA 6 Article 2 day GTA 6 review so far (HONEST) Brutally honest opinion on GTA 6 will not be biased as a former rockstar developer. Gameplay: 7/10 The fundamentals are fine. Guns have weight. Movement is responsive enough. Switching between Jason",
-   "url": "https://x.com/dotey/status/2124262007033725031",
-   "posted_at": "2026-11-21 22:01:44+00:00",
-   "category": "AI",
-   "blogger": "宝玉",
-   "handle": "dotey",
-   "kind": "quote",
-   "pinned": false
-  },
-  {
-   "text": "QQ飞车开售前一天撤掉《银魂》联动皮肤 网友投稿：11月20日，《QQ飞车手游》宣布取消原定次日开售的《银魂》联动皮肤。按原方案，玩家可以给熊猫宠物“竹影萌熊”换上日本动漫《银魂》里白狗“定春”的外观。 Show more",
-   "url": "https://x.com/whyyoutouzhele/status/2124261582050082866",
-   "posted_at": "2026-11-21 22:00:02+00:00",
-   "category": "新闻",
-   "blogger": "李老师",
-   "handle": "whyyoutouzhele",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "lidang 立党 （劝人卖房/学CS/买SP500/纳100/OpenAI/Anthrop第一人） @lidangzzz 2h 有没有token烧的没地方用的大哥，你们把GTA 6逆向一下，就用那个最新的reverse engineer anything，把场景素材全部重做一遍，改成北京市行不行？ 我想让那些还没办进京证的兄弟们提前感受一下在朝阳大悦城和西直门桥附近开车的体验。",
-   "url": "https://x.com/lidangzzz/status/2124256736140050682",
-   "posted_at": "2026-11-21 21:40:47+00:00",
-   "category": "创业搞钱",
-   "blogger": "立党",
-   "handle": "lidangzzz",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "来美国后都是 FSD 在开，有一次月费续费出问题了急得满头大汗手忙脚乱，放佛已经不会开车了🤪 Elon Musk @elonmusk 3h In FSD V15, the Tesla AI computer re-renders reality with chevrons in the sky for turns like a video game. You can tap any point on the reality revisualizer to make your car go there. Tesla 00:00 Tesla",
-   "url": "https://x.com/FuSheng_0306/status/2124253790182502474",
-   "posted_at": "2026-11-21 21:29:04+00:00",
-   "category": "创业搞钱",
-   "blogger": "傅盛",
-   "handle": "FuSheng_0306",
-   "kind": "quote",
-   "pinned": false
-  },
-  {
-   "text": "国际法院裁定缅甸犯有种族灭绝罪，中国籍法官投票支持缅甸，中国外交部回应：“根据其专业知识发表意见，也是其履职尽责的表现。”嗯，谁都知道中国法官是全世界最有专业知识、最履职尽责的，不会听领导指示的，国际法院中国籍法官也是。国际法院根本就不该有本国没有司法独立性的人去当法官。",
-   "url": "https://x.com/fangshimin/status/2124246394383089714",
-   "posted_at": "2026-11-21 20:59:41+00:00",
-   "category": "新闻",
-   "blogger": "方舟子",
-   "handle": "fangshimin",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "lidang 立党 （劝人卖房/学CS/买SP500/纳100/OpenAI/Anthrop第一人） @lidangzzz 4h 王艳说，女儿上初中了，天天做数学题做不下去，这可怎么办呢。 她试试让女儿去学校参加才艺表演，哎，发现跟她妈妈在春晚上演出的梅派戏完全一样，家里一句京剧都没教过，一张嘴已经比很多60岁老艺术家还成熟， Show more 00:00",
-   "url": "https://x.com/lidangzzz/status/2124230591142908337",
-   "posted_at": "2026-11-21 19:56:53+00:00",
-   "category": "创业搞钱",
-   "blogger": "立党",
-   "handle": "lidangzzz",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "巴林内政部通报，伊朗的一次袭击击中巴林一处民用工业设施并引发火灾，民防人员正在现场控制火势。",
-   "url": "https://x.com/__Inty__/status/2124223391855006063",
-   "posted_at": "2026-11-21 19:28:17+00:00",
-   "category": "新闻",
-   "blogger": "Inty News",
-   "handle": "__Inty__",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "今天午饭，维吾尔碎肉拌面 地址： Dolan Uyghur Restaurant 320 23rd St S Unit 50, Arlington, VA 22202 00:00",
-   "url": "https://x.com/__Inty__/status/2124217940082077721",
-   "posted_at": "2026-11-21 19:06:37+00:00",
-   "category": "新闻",
-   "blogger": "Inty News",
-   "handle": "__Inty__",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "乌克兰与英国达成协议，将用英国资金在英国生产乌克兰中远程打击无人机，成品供应乌克兰国防军。双方还讨论了加快交付LMM防空导弹，并升级乌克兰国产导弹。",
-   "url": "https://x.com/__Inty__/status/2124206935176053168",
-   "posted_at": "2026-11-21 18:22:53+00:00",
-   "category": "新闻",
-   "blogger": "Inty News",
-   "handle": "__Inty__",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "黄仁勋正四处打电话，联系华尔街的家族办公室和基金经理，盘算着重返英伟达CEO。黄仁勋的失误，也是明显的：1)找了黄乐(左边)这位中年大妈，完全扣分。如找的是范冰冰或者景甜，你看有没有人喷他？最多就是八卦；2)自己占股不到4%，没控制董事会，就信心满满让子女接班，被高管背叛也是意料之中。这是 Show more",
-   "url": "https://x.com/AsiaFinance/status/2124199563145695349",
-   "posted_at": "2026-11-21 17:53:36+00:00",
-   "category": "金融",
-   "blogger": "AsiaFinance",
-   "handle": "AsiaFinance",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "我去！Lean FRO 和 Mathlib 发了个声明证实了 Anthropic 和他的数学家的黎曼猜想证明是正确的。 查了一下为啥这两个机构有资格确认这个事实： Lean FRO，维护和发展 Lean 定理证明器的非营利研究组织。 Mathlib Initiative，支持 Mathlib 开源数学库的项目，提供专职编辑、基础设施和社区协调。 Show more",
-   "url": "https://x.com/op7418/status/2124191652793520552",
-   "posted_at": "2026-11-21 17:22:10+00:00",
-   "category": "AI",
-   "blogger": "歸藏",
-   "handle": "op7418",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "有心了，猛看还以为姚老师写的。 HaonanPro @keke202106 8h 很遗憾没有去GEO大会现场，把视频号回放内容整理了一下，转给同样想学习的朋友。 Article 第二届 GEO 大会 Day 1 全嘉宾实战精华（附 15 位讲者避坑与实操清单） 基于GEO大会视频号直播，我和Agent整理了上午场 6 位主讲、下午场 7 位主讲 + 1 场 4 人圆桌 + 11 位一线会员快分享的精华干货。可以快速过一下，对感兴趣的找对应的回放看（文章里面带了时间码）。 Part",
-   "url": "https://x.com/vista8/status/2124181241952129441",
-   "posted_at": "2026-11-21 16:40:48+00:00",
-   "category": "AI",
-   "blogger": "向阳乔木",
-   "handle": "vista8",
-   "kind": "quote",
-   "pinned": false
-  },
-  {
-   "text": "美国总统川普限制国会获取联邦机构及政府承包商的机密信息，进一步收紧立法部门对行政部门的监督渠道。",
-   "url": "https://x.com/__Inty__/status/2124172962517434757",
-   "posted_at": "2026-11-21 16:07:54+00:00",
-   "category": "新闻",
-   "blogger": "Inty News",
-   "handle": "__Inty__",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "菲律宾原计划2026年担任东盟轮值主席国期间，与中国就“南中国海行为准则”达成协议。但在11月中旬于马尼拉举行的东盟年度峰会上，菲方不得不放弃这一目标。 菲外长表示，尽管约80%的文本内容已谈妥，但关键的争议问题仍未解决。 Show more",
-   "url": "https://x.com/dw_chinese/status/2124172606651932901",
-   "posted_at": "2026-11-21 16:06:29+00:00",
-   "category": "新闻",
-   "blogger": "dw_chinese",
-   "handle": "dw_chinese",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "美国总统特朗普结束亚洲之行后为他与中俄元首会晤辩护，称他同中国国家主席习近平与俄罗斯总统普京的关系良好，有助维护美国的安全。但他说，北京正在急速发展核武器，很快可以赶上美国。 特朗普：中美俄峰会有助维护美国安全",
-   "url": "https://x.com/zaobaosg/status/2124171461732532524",
-   "posted_at": "2026-11-21 16:01:56+00:00",
-   "category": "新闻",
-   "blogger": "联合早报",
-   "handle": "zaobaosg",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "美国总统特朗普呼吁英伟达董事会给予前首席执行官黄仁勋第二次机会，让他重返掌舵。 特朗普公开呼吁让黄仁勋重掌英伟达",
-   "url": "https://x.com/zaobaosg/status/2124163690945466403",
-   "posted_at": "2026-11-21 15:31:03+00:00",
-   "category": "新闻",
-   "blogger": "联合早报",
-   "handle": "zaobaosg",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "四天前我刚说 DeepSeek 在小红书限额被喷，情感陪伴是片蓝海，结果今天又有新瓜 刷到有人晒出截图，点开别人分享的 DeepSeek 对话 直接弹出提示：由于算力不足，不再支持分享的对话继续聊 以前拿它写互动故事、玩角色扮演的人，会把调好的人设和剧情发给朋友一起接力 Show more read image description ALT",
-   "url": "https://x.com/lxfater/status/2124163485684711866",
-   "posted_at": "2026-11-21 15:30:14+00:00",
-   "category": "创业搞钱",
-   "blogger": "铁锤人",
-   "handle": "lxfater",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "美国退出国际气候外交后，许多人希望中国填补空缺。但北京已决定不主办2028年的联合国气候大会，中国代表团在土耳其COP31大会上也保持一贯的低调。分析人士认为，北京担心承担领导角色会带来更高减排目标和更多出资压力。 Show more",
-   "url": "https://x.com/dw_chinese/status/2124162483472441376",
-   "posted_at": "2026-11-21 15:26:15+00:00",
-   "category": "新闻",
-   "blogger": "dw_chinese",
-   "handle": "dw_chinese",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "要是让我当英伟达副总裁，我不在意被黄仁勋骂。",
-   "url": "https://x.com/wangzhian8848/status/2124158540575318456",
-   "posted_at": "2026-11-21 15:10:35+00:00",
-   "category": "新闻",
-   "blogger": "王局",
-   "handle": "wangzhian8848",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "中期选举惨败引发的市场崩塌，昨晚美股大跌纳指已经把今年全年涨幅跌没了从最高点下来跌了-19%多、大饼更是跌破6万点，算是真正意义上市场崩了。个人角度11月5号纳指一根大阴线以来这一波大跌核心原因就是共和党中期选举惨败导致美国政治生态变化以及一系列连锁反应引发市场对于产业政策和党争的激烈定 Show more qinbafrank @qinbafrank Nov 20 英伟达的财报以及老黄对英伟达的影响在哪里？中期选举后美国的政治生态怎样的变化？Anthropic上市后走势会如何？未来行情走势的变量是什么？多谢Beca周三晚上在币安广场的AMA聊的内容很多，正好也梳理下当时聊的要点？ 1、英伟达的财报质量和老黄离开的影响",
-   "url": "https://x.com/qinbafrank/status/2124150724284285321",
-   "posted_at": "2026-11-21 14:39:32+00:00",
-   "category": "金融",
-   "blogger": "qinbafrank",
-   "handle": "qinbafrank",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "最近大家聊 GPT-6.2 吵翻了，一边有人夸它好用，一边又骂它特别会偷工减料 我有个盆友和我说，直接把活扔给它不管，它肯定偷懒，随便敷衍你 但只要你深度配合，一直跟着调，它做出来的东西又特别惊艳，说白了就是个手动挡模型 同时我看到宝玉重度测完 GPT-6.2 Sol 就发帖吐槽 Show more 铁锤人 @lxfater Nov 19 GPT的审美太拉了，古板理工男",
-   "url": "https://x.com/lxfater/status/2124148454989459522",
-   "posted_at": "2026-11-21 14:30:31+00:00",
-   "category": "创业搞钱",
-   "blogger": "铁锤人",
-   "handle": "lxfater",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "美国芯片巨头英伟达面临多重压力：美国证监会正在调查其会计问题，国会则关注其对华芯片出口及可能存在的违规转运。与此同时，美国总统特朗普公开表示，希望因婚外情丑闻辞职的前CEO黄仁勋道歉后重返公司。 p.dw.com/p/5PiAS Show more",
-   "url": "https://x.com/dw_chinese/status/2124148329088995741",
-   "posted_at": "2026-11-21 14:30:01+00:00",
-   "category": "新闻",
-   "blogger": "dw_chinese",
-   "handle": "dw_chinese",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "【毕业即失业？德国年轻人求职遇寒冬】长期以来，大学教育一直被视为在德国获得就业机会的保障。 然而，随着经济陷入停滞，劳动力市场承压。年轻人发现开启职业生涯正变得越来越困难。 而对于完全没有职业资格的人来说，情况则要糟糕得多 Show more 00:00",
-   "url": "https://x.com/dw_chinese/status/2124140782684623194",
-   "posted_at": "2026-11-21 14:00:01+00:00",
-   "category": "新闻",
-   "blogger": "dw_chinese",
-   "handle": "dw_chinese",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "人民日报：唱空中国经济者终会落空！ 可TMD唱空中国AI科技的，唱空中国股市的已经得逞了！ 看不懂的SOL @DtDt666 Nov 19 什么是缅A？？ 11月12号，4635家下跌 11月13号，4748家下跌 11月16号，4344家下跌 11月17号，4119家下跌 11月18号：4133家下跌 今天开盘：5000家下跌 A股已经连续6天超过4000家下跌，平均每天4500家下跌，这就是缅A",
-   "url": "https://x.com/DtDt666/status/2124138519992078474",
-   "posted_at": "2026-11-21 13:51:02+00:00",
-   "category": "金融",
-   "blogger": "看不懂的SOL",
-   "handle": "DtDt666",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "用 AI 写网页，最烦的是不是界面丑得没法看？ 谷歌实验室开源了一套设计技能包，叫 stitch-skills GitHub 已经 1.1 万星，连续 4 天挂在热榜上 Stitch 是谷歌自家的 AI 画界面工具 写几句大白话或者丢张参考图，就能出网页和 App 界面 但以前画完原型还得自己对着敲代码 Show more GitHub - google-labs-code/stitch-skills: A library of Agent Skills designed to work with the Stitch...",
-   "url": "https://x.com/lxfater/status/2124133258027728994",
-   "posted_at": "2026-11-21 13:30:07+00:00",
-   "category": "创业搞钱",
-   "blogger": "铁锤人",
-   "handle": "lxfater",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "Antigravity 重置了 Varun Mohan @_mohansolo 15h Reset everyone’s Gemini quota on Antigravity. The caching improvements have increased the amount you can get done in quota by 22%. Enjoy building with Neon over the weekend!",
-   "url": "https://x.com/op7418/status/2124128390391431502",
-   "posted_at": "2026-11-21 13:10:47+00:00",
-   "category": "AI",
-   "blogger": "歸藏",
-   "handle": "op7418",
-   "kind": "quote",
-   "pinned": false
-  },
-  {
-   "text": "沃尔玛正在亚马逊化？这条金融情报，被轻视了？沃尔玛的美国广告业务37%增长，印证了其向“零售媒体平台”转型的成效，将消费流量转化为品牌商竞相购买的营销触点。在零售端，顶尖品牌AI分析机构 @Brand 认为：沃尔玛与亚马逊正加速趋同，均以“零售引流+生态变现(佣金/履约/会员/广告)”为核心。但在利润结 Show more",
-   "url": "https://x.com/AsiaFinance/status/2124124832614736113",
-   "posted_at": "2026-11-21 12:56:39+00:00",
-   "category": "金融",
-   "blogger": "AsiaFinance",
-   "handle": "AsiaFinance",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "Antigravity Flow：让Antigravity直接在浏览器里操作Google Flow制作视频 这个插件将Google的AI影视创作工具Google Flow接入了Antigravity，实现从剧本分镜到角色创建、视频生成与剪辑的全流程自动化。 Show more WeZZard @realWeZZard 19h 在 Antigravity 使用 Google 视频生成平台 Flow 的插件： agy plugin install + repo URL 即可安装（repo URL 会被 X 转换成短链接，这里就不贴了） github.com/wezzard/antigr…",
-   "url": "https://x.com/Gorden_Sun/status/2124124404208804306",
-   "posted_at": "2026-11-21 12:54:56+00:00",
-   "category": "AI",
-   "blogger": "Gorden_Sun",
-   "handle": "Gorden_Sun",
-   "kind": "quote",
-   "pinned": false
-  },
-  {
-   "text": "Ink Studio：用代码绘制、驱动和模拟像素风3D场景 做像素游戏的好东西。 Show more 00:00",
-   "url": "https://x.com/Gorden_Sun/status/2124121978554736906",
-   "posted_at": "2026-11-21 12:45:18+00:00",
-   "category": "AI",
-   "blogger": "Gorden_Sun",
-   "handle": "Gorden_Sun",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "以前大家觉得 AI 干活不靠谱，总怪大模型还不够聪明 但 Google 和斯坦福刚放出的免费课和作业都在讲同一件事： 真正决定 AI 稳不稳的，是外面那层管刹车和兜底的外壳，圈里叫 Harness 这两天正好有人啃 DeepSeek 外壳源码崩了 说它不像大模型有数学公式，拆开就是一个死循环 Show more GitHub - cs329z/assignment1-harness: CS 329Z Assignment 1: Building an Agent Harness (starter)",
-   "url": "https://x.com/lxfater/status/2124118182088569099",
-   "posted_at": "2026-11-21 12:30:13+00:00",
-   "category": "创业搞钱",
-   "blogger": "铁锤人",
-   "handle": "lxfater",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "又是经典的白左圣母婊 Dara 🇩🇪 @Raeubertochtah 23h Eine polnische Reise-Influencerin segelt mit einem kleinen Katamaran Richtung Südamerika. Vor der Westsahara kommt ihnen ein überladenes Holzboot mit Dutzenden Männern entgegen, Kurs Europa. Sie fragt den Kapitän, was man tun kann. Der startet den Motor und fährt weiter. Danach Ekonomat 00:00 Ekonomat",
-   "url": "https://x.com/Rumoreconomy/status/2124109208732016702",
-   "posted_at": "2026-11-21 11:54:34+00:00",
-   "category": "金融",
-   "blogger": "财经真相",
-   "handle": "Rumoreconomy",
-   "kind": "quote",
-   "pinned": false
-  },
-  {
-   "text": "黎曼猜想可能真的要被AI证明了！这个困扰人类167年的数学难题，终于有了突破性的进展。 Anthropic数学家和Claude一起写出了1700多万行证明代码，多个独立检查已经通过，数学家们还在连夜验证。 我看了一天，越看越激动。AI的知识广度、推理能力和工作效率，已经到了让人难以想象的程度。 Show more 00:00",
-   "url": "https://x.com/FuSheng_0306/status/2124098665187078526",
-   "posted_at": "2026-11-21 11:12:40+00:00",
-   "category": "创业搞钱",
-   "blogger": "傅盛",
-   "handle": "FuSheng_0306",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "周末暗盘，金融市场止血反弹",
-   "url": "https://x.com/Rumoreconomy/status/2124097148795150784",
-   "posted_at": "2026-11-21 11:06:38+00:00",
-   "category": "金融",
-   "blogger": "财经真相",
-   "handle": "Rumoreconomy",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "新节目，《中美贸易战内幕：习近平川普之间的刘鹤》。各位来挑挑毛病。",
-   "url": "https://x.com/wangzhian8848/status/2124083610752073830",
-   "posted_at": "2026-11-21 10:12:51+00:00",
-   "category": "新闻",
-   "blogger": "王局",
-   "handle": "wangzhian8848",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "@ericyangpan 杨攀老师的推特账号在这里 Stometa @stometaverse 14h 今天最大的收获： 移动互联网时代的机会源起于使用手机的人从0 到 亿 AI时代的机会将缘起于Agent的数量从0 到无限大 手机的数量受限于人 agent的数量受限于算力 一端，agent 海量增长，要为agent提供服务 另一端，供给海量增长，要通过信任，用agent 交付结果 token + 信任，做承载这两端的事情",
-   "url": "https://x.com/vista8/status/2124075400720687348",
-   "posted_at": "2026-11-21 09:40:13+00:00",
-   "category": "AI",
-   "blogger": "向阳乔木",
-   "handle": "vista8",
-   "kind": "quote",
-   "pinned": false
-  },
-  {
-   "text": "终于有空把我的蓝 V 充值回来了。 为了庆祝关注我 X 的朋友过了 70K，我决定给大家送哥飞 SEO Agent 积分，每人 700 积分，总共送出 70 个名额，先到先得，请打开 seo.web.cafe/u/ 得到你的专属 URL 发到这条推文评论区，我会给每一条留言送 700 积分，只有 70 个名额，先到先得哦。 Show more 哥飞 @gefei55 Nov 20 这周太忙，以至于掉蓝 V 了，都还没空去补。",
-   "url": "https://x.com/gefei55/status/2124073471269650473",
-   "posted_at": "2026-11-21 09:32:33+00:00",
-   "category": "创业搞钱",
-   "blogger": "哥飞",
-   "handle": "gefei55",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "Gemini Neon 做视频效果也不错 视频制作的 Artifact（skill）： github.com/JimLiu/open-ar… 00:00",
-   "url": "https://x.com/dotey/status/2124052093971624234",
-   "posted_at": "2026-11-21 08:07:36+00:00",
-   "category": "AI",
-   "blogger": "宝玉",
-   "handle": "dotey",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "Gemini APP也可以生成动图GIF了，使用的方案是生成视频然后转成GIF图，效果会比GPT的好非常非常多，动作会很连贯不跳帧 Google Gemini @GeminiApp Nov 20 Say hello to GIFs in Gemini. Say goodbye to searching for the perfect one. From looping photo effects to funny memes, create any GIF you can imagine with our latest video model, Gemini Omni 1.2 Flash, for smooth motion and consistent quality across every frame.",
-   "url": "https://x.com/Gorden_Sun/status/2124049230566453321",
-   "posted_at": "2026-11-21 07:56:14+00:00",
-   "category": "AI",
-   "blogger": "Gorden_Sun",
-   "handle": "Gorden_Sun",
-   "kind": "quote",
-   "pinned": false
-  },
-  {
-   "text": "第一次在飞机上联网，第一次使用Starlink，纪念一下！",
-   "url": "https://x.com/Rumoreconomy/status/2124043720605737312",
-   "posted_at": "2026-11-21 07:34:20+00:00",
-   "category": "金融",
-   "blogger": "财经真相",
-   "handle": "Rumoreconomy",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "最近从 Fable 5.2 开始，到 GPT-6.2 Astra，再到最新的 Gemini Neon 感觉 AI 做游戏已经是 Vibe Coding 之后另一个非常稳定且很有前景的用例了。 刚好我朋友一直在做 AI 游戏工具 Yoroll，而且他们平台现在还有 4 折的 Fable 5.2 可以用。 他们这个产品内置了非常多 AI 做游戏需要的工具： 像 3D Show more Yoroll @YorollAI Nov 20 From one sentence to a shippable 3D game. ✨ Yoroll Code handles the engine, assets, 3D models, levels, animation, music, packaging, and monetization — so you can go from idea to playable game without the usual pipeline. Members save up to 60% on Claude Fable 5.2. 00:00",
-   "url": "https://x.com/op7418/status/2124041210805600332",
-   "posted_at": "2026-11-21 07:24:22+00:00",
-   "category": "AI",
-   "blogger": "歸藏",
-   "handle": "op7418",
-   "kind": "quote",
-   "pinned": false
-  },
-  {
-   "text": "相比 AI 证明黎曼猜想 1859年提出黎曼猜想的那个人类更令人惊叹啊 Yuri Sagalov @yuris Nov 20 Assuming the Riemann hypothesis proof is real, I think it says something remarkable about human creativity/ingenuity that one person in 1859 could pose a question that would take 250,000 pages to answer.",
-   "url": "https://x.com/oran_ge/status/2124036780135780840",
-   "posted_at": "2026-11-21 07:06:45+00:00",
-   "category": "AI",
-   "blogger": "Orange AI",
-   "handle": "oran_ge",
-   "kind": "quote",
-   "pinned": false
-  },
-  {
-   "text": "OpenAI公布了他们的反蒸馏方案进展 OpenAI升级了GPT-6.2 Astra和GPT-6.2 Sol两款模型的防护系统，通过专门的防套取训练、全流程内容监测拦截以及接口绑定技术，把模型的内部推理过程和当前对话深度绑定，不允许跨对话提取或让旧版弱防护模型读取。 Show more OpenAI @OpenAI Nov 20 Distillation can reproduce powerful AI capabilities without the safeguards built around them. We’re sharing new research on our work to combat distillation of our models, how these capabilities transfer, and how we detect and disrupt coordinated attempts. These findings are",
-   "url": "https://x.com/Gorden_Sun/status/2124030999663108180",
-   "posted_at": "2026-11-21 06:43:47+00:00",
-   "category": "AI",
-   "blogger": "Gorden_Sun",
-   "handle": "Gorden_Sun",
-   "kind": "quote",
-   "pinned": false
-  },
-  {
-   "text": "纽约时报的头版头条，竟然不是股市暴跌",
-   "url": "https://x.com/Rumoreconomy/status/2124028518619373573",
-   "posted_at": "2026-11-21 06:33:56+00:00",
-   "category": "金融",
-   "blogger": "财经真相",
-   "handle": "Rumoreconomy",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "深圳城市建设给了特朗普一个小小的震撼。他要点个外卖，会更震撼。",
-   "url": "https://x.com/wangzhian8848/status/2124001902547619997",
-   "posted_at": "2026-11-21 04:48:10+00:00",
-   "category": "新闻",
-   "blogger": "王局",
-   "handle": "wangzhian8848",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "黄金回撤超−37% BTC回撤超−58% 白银回撤超−67% 纳指回撤超-18% 上证回撤超−17% 那么，为什么你总在繁荣时入场、萧条时离场？ 10本经典帮你看懂经济周期 经济运行如四时更迭，繁荣、衰退、萧条、复苏循环往复，信贷、库存、技术革新共同驱动周期起伏，资产价格涨跌亦是周期的外在映射。 Show more",
-   "url": "https://x.com/DtDt666/status/2123995761537151057",
-   "posted_at": "2026-11-21 04:23:46+00:00",
-   "category": "金融",
-   "blogger": "看不懂的SOL",
-   "handle": "DtDt666",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "看了一眼最新的生财 TokenRank 上面的工具使用排行榜，有点意思了。 1. 虽然 Codex 是被吐槽最多的，但目前仍然是被最多人用的，历史惯性上很多人继续在用 2. WorkBuddy 不知不觉已经成为第二大工具，估计再过一两个月，就成为生财圈友使用的第一大工具 3. 虽然说 Claude Code 很难搞定，但仍然有 Show more",
-   "url": "https://x.com/yiren_ai/status/2123993402698297457",
-   "posted_at": "2026-11-21 04:14:23+00:00",
-   "category": "创业搞钱",
-   "blogger": "亦仁",
-   "handle": "yiren_ai",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "「信息」能不能传播，看「新奇度」。 「模型」能不能传播，看「普适度」。",
-   "url": "https://x.com/lijigang/status/2123992550411214938",
-   "posted_at": "2026-11-21 04:11:00+00:00",
-   "category": "AI",
-   "blogger": "李继刚",
-   "handle": "lijigang",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "比特币周末还在流血，五万关口也就几天的事",
-   "url": "https://x.com/Rumoreconomy/status/2123988308569325773",
-   "posted_at": "2026-11-21 03:54:09+00:00",
-   "category": "金融",
-   "blogger": "财经真相",
-   "handle": "Rumoreconomy",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "曼哈顿第五大道。雪莉-尼德兰酒店公寓的整层18楼住宅，刚以800万美元售出。郭文贵2015年以6750万美元买入，2026年11月以800万美元交割，名义跌幅约88%。但这套房在破产出售前，最后一次挂牌价已降到1200万美元。为何这么便宜？因为每月还要付85,654美元物业和房产税。就是说，合作公寓CO-OP每年维持成 Show more 00:00",
-   "url": "https://x.com/AsiaFinance/status/2123984708253929542",
-   "posted_at": "2026-11-21 03:39:50+00:00",
-   "category": "金融",
-   "blogger": "AsiaFinance",
-   "handle": "AsiaFinance",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "纽约时报对黄仁勋的系列报道和评论，真的让人大跌眼镜。",
-   "url": "https://x.com/wangzhian8848/status/2123973246848758035",
-   "posted_at": "2026-11-21 02:54:18+00:00",
-   "category": "新闻",
-   "blogger": "王局",
-   "handle": "wangzhian8848",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "谷歌现在真争气呀！ 他们推出了黑五最高 50% 的折扣和 Antigravity 的重置功能，这下可以爽用了 Neon 了。 首先是他们启动了黑色星期五的优惠活动： 从今天到 11 月 26 号，谷歌的 Plus 和年度 Pro 计划最高会有 50% 的优惠。Ultra 没有，希望他们后面给 Ultra Show more",
-   "url": "https://x.com/op7418/status/2123965901787873382",
-   "posted_at": "2026-11-21 02:25:07+00:00",
-   "category": "AI",
-   "blogger": "歸藏",
-   "handle": "op7418",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "Hulten's theorem(赫尔滕定理)： 某个行业效率提高了，整个经济因此多出来的产出，大约等于「这个行业的销售额占 GDP 的比例」乘以「它效率提高的幅度」。 举个例子： 假设电力行业的销售额相当于 GDP 的 3%。某天电力行业的成本下降了 10%，也就是同样的投入能多发 10% 的电。 Show more",
-   "url": "https://x.com/lijigang/status/2123961843995603224",
-   "posted_at": "2026-11-21 02:08:59+00:00",
-   "category": "AI",
-   "blogger": "李继刚",
-   "handle": "lijigang",
-   "kind": "post",
-   "pinned": false
-  },
-  {
-   "text": "当前的-12%回撤对于标普500来说，只是司空见惯的调整。 标普500指数自1928年以来年均回报率为10%，年内平均回撤为-16%。没有这种偶尔的下跌，就不会有上涨。 没有风险，就没有回报。 继续加仓10万刀，目前VOO持仓破175万刀了。 均价来到543.71。",
-   "url": "https://x.com/DtDt666/status/2123961548578406680",
-   "posted_at": "2026-11-21 02:07:49+00:00",
-   "category": "金融",
-   "blogger": "看不懂的SOL",
-   "handle": "DtDt666",
    "kind": "post",
    "pinned": false
   },
